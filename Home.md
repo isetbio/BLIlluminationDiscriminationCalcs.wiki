@@ -1,3 +1,3 @@
 Welcome to the BLIlluminationDiscriminationCalcs wiki!
 
-This is where some documentation goes.
+[Simple Chooser Model Tutorial](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Simple-Chooser-Model-Tutorial)
