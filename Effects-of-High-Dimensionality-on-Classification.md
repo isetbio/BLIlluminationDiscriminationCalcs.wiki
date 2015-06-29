@@ -52,7 +52,7 @@ Here are the links to the full figures of percents and p values:
 [Full Figures](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Full-Figures-for-Euclidian-Distance)
 
 Here is a comparison of when the dimensionality is 10000:
-[1000 Dimensions](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Euclidian-Distance-for-10000-Dimensions)
+[10000 Dimensions](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Euclidian-Distance-for-10000-Dimensions)
 
 These results make sense when considering that the Poisson distribution
 scales with the length of the mean.  In the orthogonal case, especially
@@ -79,7 +79,7 @@ similar.
 
 Here are the links to the full figures of percents and p values: [Full Figures](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Full-Figures-for-SVM)
 
-Here is a comparison of when the dimensionality is 10000:
+Here is a comparison of when the dimensionality is 10000:[10000 Dimensions]
 [https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/SVM-at-10000-Dimensions](10000 Dimensions)
 
 This result can explained by the SVM creating a hyperplane using support
@@ -89,4 +89,3 @@ the case where the distance of the comparison and test vectors to the
 hyperplane is small relative the size of their noise clouds.  In this
 case, a series of random draws should result in an even amount of vectors
 from both sides of the hyperplane.
-
