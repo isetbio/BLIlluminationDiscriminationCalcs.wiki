@@ -49,9 +49,10 @@ negative direction, where accuracy reached apprixmately 10% for high k in
 10000 dimensions.
 
 Here are the links to the full figures of percents and p values:
+[Full Figures](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Full-Figures-for-Euclidian-Distance)
 
 Here is a comparison of when the dimensionality is 10000:
-
+[1000 Dimensions](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Euclidian-Distance-for-10000-Dimensions)
 
 These results make sense when considering that the Poisson distribution
 scales with the length of the mean.  In the orthogonal case, especially
