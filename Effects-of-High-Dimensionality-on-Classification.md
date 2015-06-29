@@ -77,10 +77,10 @@ plots) where p < 0.05.  As with the Euclidian measure, the percent
 correct between the Poisson and the Poisson approximation were very
 similar.
 
-Here are the links to the full figures of percents and p values:
+Here are the links to the full figures of percents and p values: [Full Figures](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Full-Figures-for-SVM)
 
 Here is a comparison of when the dimensionality is 10000:
-
+[https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/SVM-at-10000-Dimensions](10000 Dimensions)
 
 This result can explained by the SVM creating a hyperplane using support
 vectors to classify the test sets.  Since this hyperplane is fixed, it is
