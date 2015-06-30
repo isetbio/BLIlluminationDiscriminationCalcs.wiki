@@ -1,38 +1,18 @@
-To help our understanding of how certain methods of classification behave
-in high dimensionality, we created two scripts,
-dimensionalityLinearclassifiers.m and distanceBasedClassifierTutorial.m,
-that investigate such behaviors.  
+To help our understanding of how certain methods of classification behave in high dimensionality, we created two scripts, dimensionalityLinearclassifiers.m and linearClassifierTutorial.m, that investigate the classifier behavior as a function of noise type, noise level, and classification method. The two scripts are structured the same, except that one uses distance based classifiers and one uses an SVM derived linear classifier.
 
-In both scripts, randomly generated test data is subjected to the
-addition of noise in the form of draws from a Gaussian distribution,
-Poisson distribution, and a Poisson approximation in the that is a
-Gaussian with the standard deviation set to the square root of the mean.
-The mean of the Gaussian distribution was scaled to the vector length
-between the comparison vector and the test vector.  This is detailed in
-both scripts.
+In both scripts, randomly generated test data are subjected to the addition of noise in the form of draws from a Gaussian distribution, Poisson distribution, and a Poisson approximation (in the that is a Gaussian with the standard deviation set to the square root of the mean for each vector entry).
 
-Additionally, we specified three direction for the test vector that are
-relative to the comparison vector.  The test vector was either a positive
-extension of the comparison, a negative extension of the comparison, or
-orthogonal to the comparison.  The distance between the vectors in all
-three cases was set to be 0.05 * length of comparison vector.
+Additionally, we specified three directions for the test vector, relative to the comparison vector. The test vector was either a positive extension of the comparison, a negative extension of the comparison, or
+orthogonal to the comparison.  The distance between the vectors in all three cases was set to be 0.05 * length of comparison vector.
 
-Classification consisted of two separate draws of noise for the
-comparison vector and one draw for the test vector.  One comparison
-served as the reference.  If the other comparison was chosen, the result
-was considered correct.  In the case of the SVM, correct classification
-into arbitrarily determined classes for the comparison and test vectors
-was considered.
+For the distance based classifiers, the simulation for each trial consisted of two separate noisy draws for the
+comparison vector and one noisy draw for the test vector.  One comparison served as the reference.  Whichever of the other comparison and the test was closest in vector distance to the reference was chosen on that trial. If the other comparison was chosen, the result was considered correct.  This models a psychophysical experiment in which the subject sees a comparison, followed by another view of the comparison and the test in random order.  The subject chooses which of the second two stimuli is the same as the initial, reference, comparison.
 
-For the case of the distance based classifier, only the Euclidian measure
-was thoroughly tested, although several other measures of distance are
-coded in to the script and can also be tested if so desired.  
+For the case of the distance based classifiers, only the Eucledian measure was thoroughly explored, although several other measures of distance are coded into the tutorial script and can also be explored if desired. 
 
-For the Euclidian measure, across all three directions for the test
-vector (positive, negative, orthogonal) the draw from the Gaussian
-distribution approached fifty percent as the noise factor k increased.
-In all three directions, this happened at k >= 1000 (p > 0.05) with the
-exception of Orthogonal k = 1000 dimensionality = 10000.  The draw from
+For the linear classifiers, the classifier was trained separately for each noise level and type on one set of random draws of equal numbers of comparison and tests, and then its performance was tested on a separate set of random draws.  Percent correct on the test set was computed.  This models a classification experiment where one stimulus per trial is presented, but after the subject is well-trained on the classification.
+
+For the Eucledian measure, accuracy across all three directions for the test vector (positive, negative, orthogonal) the draw from the Gaussian distribution approached fifty percent as the noise factor k increased.  We scaled noise so that a noise factor of 1 corresponds roughly to a noise distribution with standard deviation comparable to the vector length between comparison and test. For all three test directions, this happened at k >= 1000 (p > 0.05) with the exception of Orthogonal k = 1000 dimensionality = 10000.  The draw from
 the Poisson and the Poisson approximation were agreeable to each other
 across all three directions and will be referred to together in this
 summary.  With the Poisson noise, only the orthogonal direction showed
