@@ -78,5 +78,6 @@ dimensions, a behavior not present in the positive and negative cases.
 Additionally, while the TpN accuracy increases with dimensionality, the
 non-TpN accuracy actually decreases with increased dimensionality.
 
-Figures will be uploaded shortly.  Please note that the figures currently linked to in the side bar are from a previous run and are outdated.
+Figures for SVM Trained per Noise Level: [Full Figures](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Figures-for-SVM-Trained-per-Noise-Level)
 
+Figures for SVM NOT Trained per Noise Level: [Full Figures](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Full-Figures-for-SVM-NOT-Trained-per-Noise-Level)
