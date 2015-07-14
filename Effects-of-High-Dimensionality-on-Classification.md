@@ -1,4 +1,4 @@
-##Introduction
+###Introduction
 
 To help our understanding of how certain methods of classification behave, and in particular how they behave for spaces with high dimension, we created two scripts, linearClassifierTutorial.m and distanceBasedClassifierTutorial.m, that investigate such behaviors. 
 
