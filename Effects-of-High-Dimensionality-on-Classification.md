@@ -1,32 +1,12 @@
-To help our understanding of how certain methods of classification behave
-in high dimensionality, we created two scripts,
-dimensionalityLinearclassifiers.m and distanceBasedClassifierTutorial.m,
-that investigate such behaviors.  
+To help our understanding of how certain methods of classification behave, and in particular how they behave for spaces with high dimension, we created two scripts, linearClassifierTutorial.m and distanceBasedClassifierTutorial.m, that investigate such behaviors. 
 
-In both scripts, randomly generated test data is subjected to the
-addition of noise in the form of draws from a Gaussian distribution,
-Poisson distribution, and a Poisson approximation in the that is a
-Gaussian with the standard deviation set to the square root of the mean.
-The mean of the Gaussian distribution was scaled to the vector length
-between the comparison vector and the test vector.  This is detailed in
-both scripts.
+Both scripts have the same basic structure and investigate how noisy draws from two distributions can be classified, as a function of the amount and type of noise, the mean difference between the distributions, and the dimensionality of the stimulus space.  The scripts differ in how the classification is done.
 
-Additionally, we specified three direction for the test vector that are
-relative to the comparison vector.  The test vector was either a positive
-extension of the comparison, a negative extension of the comparison, or
-orthogonal to the comparison.  The distance between the vectors in all
-three cases was set to be 0.05 * length of comparison vector.
+In both scripts, two stimulus classes are defined.  We start with the comparison distribution, whose mean is on the unit circle.  We then create a test vector mean, by perturbing the mean of the comparison distribution.  We can make the test vector correspond to an increase in vector length, a decrease in vector length, or head in a direction orthogonal to the test.  By default we study test perturbations whose length is 5% of the comparison mean. 
 
-Classification consisted of two separate draws of noise for the
-comparison vector and one draw for the test vector.  One comparison
-served as the reference.  If the other comparison was chosen, the result
-was considered correct.  In the case of the SVM, correct classification
-into arbitrarily determined classes for the comparison and test vectors
-was considered.
+The two classes to be discriminated are specified as noisy draws from the comparison and test distributions.  Noise can be iid Gaussian, Poisson or the Gaussian approximation to the Poisson (Gaussian with standard deviation in each dimension set to the mean in that dimension).  In addition, we have a parameter that scales the size of the noise.  Setting the noise scaling parameter (k) to k=1 makes the standard deviation of the noise roughly equal to the distance between the mean of the comparison and test vectors.  The tutorial scripts themselves provide more detail.
 
-For the case of the distance based classifier, only the Euclidian measure
-was thoroughly tested, although several other measures of distance are
-coded in to the script and can also be tested if so desired.  
+The distance based classifier models an experiment where a draw from the comparison is provided, along with another draw from the comparison and a draw from the test.  The classifier tries to decide which of the latter two is from the comparison distribution and works in a memoryless fashion.  On each trial, the distance between the known (first) comparison and the other two stimuli is computed, and the classifier chooses the one that has the smallest distance.  It is correct if this is the second draw from the comparison.  We have only explored the Euclidean distance metric in any detail, although the code implements other metrics as well.
 
 For the Euclidian measure, across all three directions for the test
 vector (positive, negative, orthogonal) the draw from the Gaussian
