@@ -1,3 +1,5 @@
+##Introduction
+
 To help our understanding of how certain methods of classification behave, and in particular how they behave for spaces with high dimension, we created two scripts, linearClassifierTutorial.m and distanceBasedClassifierTutorial.m, that investigate such behaviors. 
 
 Both scripts have the same basic structure and investigate how noisy draws from two distributions can be classified, as a function of the amount and type of noise, the mean difference between the distributions, and the dimensionality of the stimulus space.  The scripts differ in how the classification is done.
