@@ -11,10 +11,8 @@ If you would like to get involved with this project, please email David Brainard
 
 ## Documentation
 
-###[Classification Tutorials](Classification Tutorials)
+* [Classification Tutorials](Classification Tutorials). This project involves using machine classification techniques to model human performance.  As part of trying to make sure we know what we are doing, we wrote some simple Matlab tutorials that illustrate the behavior of classification techniques as a function of stimulus and noise properties, and in particular as the dimensionality of the stimulus space increases. These are described in this section of the wiki.
 
-This project involves using machine classification techniques to model human performance.  As part of trying to make sure we know what we are doing, we wrote some simple Matlab tutorials that illustrate the behavior of classification techniques as a function of stimulus and noise properties, and in particular as the dimensionality of the stimulus space increases. These are described in this section of the wiki.
-
-[Simple Chooser Model Tutorial](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Simple-Chooser-Model-Tutorial)
+* [First Order Model](First Order Model)
 
 
