@@ -4,7 +4,7 @@ This goal of this project is implement a computational observer model for psycho
 
 ## Documentation
 
-[Classification Tutorials](Effects-of-High-Dimensionality-on-Classification)
+[Classification Tutorials](Classification Tutorials)
 
 [Simple Chooser Model Tutorial](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Simple-Chooser-Model-Tutorial)
 
