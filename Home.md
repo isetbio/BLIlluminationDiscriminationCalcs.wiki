@@ -8,7 +8,9 @@ This goal of this project is implement a computational observer model for psycho
 
 * [Classification Tutorials](Classification Tutorials). This project involves using machine classification techniques to model human performance.  As part of trying to make sure we know what we are doing, we wrote some simple Matlab tutorials that illustrate the behavior of classification techniques as a function of stimulus and noise properties, and in particular as the dimensionality of the stimulus space increases. These are described in this section of the wiki.
 
-* [First Order Model](First Order Model)
+* [The Psychophysical Experiment](Psychophysical Experiment). A description of the basic psychophysical experiment we want to model is provided here.
+
+* [First Order Model](First Order Model).
 
 ## Etc
 
