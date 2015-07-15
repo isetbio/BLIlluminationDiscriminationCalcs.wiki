@@ -8,9 +8,9 @@ In both scripts, two stimulus classes are defined.  We start with the comparison
 
 The two classes to be discriminated are specified as noisy draws from the comparison and test distributions.  Noise can be iid Gaussian, Poisson or the Gaussian approximation to the Poisson (Gaussian with standard deviation in each dimension set to the mean in that dimension).  In addition, we have a parameter that scales the size of the noise.  Setting the noise scaling parameter (k) to k=1 makes the standard deviation of the noise roughly equal to the distance between the mean of the comparison and test vectors.  The tutorial scripts themselves provide more detail, and may be of interest to those learning about machine classification particularly as applied to modeling human performance.
 
-##Distance based classifier
+##Distance-Based classifier
 
-The distance based classifier models an experiment where a draw from the comparison is provided, along with another draw from the comparison and a draw from the test.  The classifier tries to decide which of the latter two is from the comparison distribution and works in a memoryless fashion.  On each trial, the distance between the known (first) comparison and the other two stimuli is computed, and the classifier chooses the one that has the smallest distance.  It is correct if this is the second draw from the comparison.  We have only explored the Euclidean distance metric in any detail, although the code implements other metrics as well.
+The distance-based classifier models an experiment where a draw from the comparison is provided, along with another draw from the comparison and a draw from the test.  The classifier tries to decide which of the latter two is from the comparison distribution and works in a memoryless fashion.  On each trial, the distance between the known (first) comparison and the other two stimuli is computed, and the classifier chooses the one that has the smallest distance.  It is correct if this is the second draw from the comparison.  We have only explored the Euclidean distance metric in any detail, although the code implements other metrics as well.
 
 For the Euclidian measure, across all three directions for the test
 vector (positive, negative, orthogonal) performance for iid Gaussian noise approached fifty percent as the noise factor k increased. In all three directions, the drop to 50% happened for k about 100 (p > 0.05) and this was true for all dimensions of the stimulus space studied (10 through 10000).
@@ -32,10 +32,15 @@ also scaled accordingly.  Therefore, when the Poisson noise is multiplied by the
 noise factor k, one of the noise distributions must grows faster in variance than the
 other.  This means that there is an increasing separation between draws from the two categories with increasing noise factor, because the more extreme draws tend to belong to one class.  The distance based classifier can take advantage of this information, but in one case (the negative excursion) it gets the sign of the classification backwards.
 
-For the SVM, there were to methods to training.  One was to train the SVM
-with data at the adjusted k = 1 value and use the same SVM for
-classifying data from all noise levels.  The second method was to train a
-new SVM for each noise level for classification.  In both the positive
+##Linear Classifier
+
+The tutorial script uses Matlab's implementation of a support vector machine (SVM) to train and use a linear classifier.  Here we imagine that the psychophysical experiment is a classification experiment, where one stimulus from either the comparison or test distribution is presented on each trial and the subject indicates which.  The classifier is trained using a training data set with equal number of draws from comparison and test distributions and evaluated using a separate data set.  The same conditions as for the distance-based classifier are explored.
+
+For the SVM, we tried two methods of training.  One was to train the SVM with data at the adjusted k = 1 value and use the same SVM for classifying data from all noise levels.  This basically trains in a relatively low noise regime.
+
+The second method was to train a separate SVM for each noise level.  This seemed to us like it would optimize performance, but in practice it isn't clear that the SVM can learn well when noise levels are huge.
+
+In both the positive
 and negative perturbation directions, the method of training a new SVM
 for each noise level (TpN) performed worse in high dimensions of 1000 and
 10000.  This is noticeable at k = 100 and k = 10000.  Both the TpN and
