@@ -13,27 +13,14 @@ The two classes to be discriminated are specified as noisy draws from the compar
 The distance based classifier models an experiment where a draw from the comparison is provided, along with another draw from the comparison and a draw from the test.  The classifier tries to decide which of the latter two is from the comparison distribution and works in a memoryless fashion.  On each trial, the distance between the known (first) comparison and the other two stimuli is computed, and the classifier chooses the one that has the smallest distance.  It is correct if this is the second draw from the comparison.  We have only explored the Euclidean distance metric in any detail, although the code implements other metrics as well.
 
 For the Euclidian measure, across all three directions for the test
-vector (positive, negative, orthogonal) the draw from the Gaussian
-distribution approached fifty percent as the noise factor k increased.
-In all three directions, this happened at k >= 1000 (p > 0.05) with the
-exception of Orthogonal k = 1000 dimensionality = 10000.  The draw from
-the Poisson and the Poisson approximation were agreeable to each other
-across all three directions and will be referred to together in this
-summary.  With the Poisson noise, only the orthogonal direction showed
-convergence to fifty percent in high k. 
+vector (positive, negative, orthogonal) performance for iid Gaussian noise approached fifty percent as the noise factor k increased. In all three directions, the drop to 50% happened for k about 100 (p > 0.05) and this was true for all dimensions of the stimulus space studied (10 through 10000).
 
-In the case of the positive and negative directions, results differed
-from fifty percent significantly.  In the positive dimension, increase in
-dimensionality resulted in an increase of classification accuracy in high
-k, approximately 90% at 10000 dimensions.  The reverse occurred in the
-negative direction, where accuracy reached apprixmately 10% for high k in
-10000 dimensions.
+Performance for the Poisson and Poisson approximated with a Gasussian were similar to each other for all cases.  For Poisson noise, pefrormance converged to 50% only when the test was in the orthogonal direction, for which performance resembled the Gaussian case studied above.
 
-Here are the links to the full figures of percents and p values:
-[Full Figures](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Full-Figures-for-Euclidian-Distance)
+For the positive and negative test excursions, performance for the Poisson case reach asymptotes different from 50% as noise increased, with the effect becoming more exaggerated as dimensionality increased.  For example, classification performance was approximately 90% for stimulus dimension 10000, for the highest k studied (100000).  For the negative test excursion, the asymptote was approximately 10% rather than 90%.
 
-Here is a comparison of when the dimensionality is 10000:
-[10000 Dimensions](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Euclidian-Distance-for-10000-Dimensions)
+Here are links to figures showing percent correct for the various cases discussed above.
+[Full Figures](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Full-Figures-for-Euclidian-Distance).
 
 These results make sense when considering that the Poisson distribution
 scales with the length of the mean.  In the orthogonal case, especially
@@ -41,11 +28,9 @@ in high dimensions, the test vector was not perturbed in a manner that
 would increase its vector length significantly.  This is analogous to
 picking two points on a unit circle.  However, when the test vector was
 either a positive or negative extension of the comparison, its length is
-also scaled according.  Therefore, when the Poisson noise is multiplied by the
-noise factor k, one of the noise distributions must grow faster than the
-other.  This results in extremely skewed accuracy results in high
-dimensions where the growth of the noise is amplified due to the
-dimensionality.
+also scaled accordingly.  Therefore, when the Poisson noise is multiplied by the
+noise factor k, one of the noise distributions must grows faster in variance than the
+other.  This means that there is an increasing separation between draws from the two categories with increasing noise factor, because the more extreme draws tend to belong to one class.  The distance based classifier can take advantage of this information, but in one case (the negative excursion) it gets the sign of the classification backwards.
 
 For the SVM, there were to methods to training.  One was to train the SVM
 with data at the adjusted k = 1 value and use the same SVM for
