@@ -1,0 +1,1 @@
+This poster, presented at the Vision Sciences Society Annual Meeting in 2015, provides a description of the experiment.
