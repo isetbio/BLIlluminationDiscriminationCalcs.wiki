@@ -15,4 +15,9 @@ If you would like to get involved with this project, please email David Brainard
 
 * [First Order Model](First Order Model)
 
+## Etc
+
+* [About Us](About Us)
+* [Join Us](Join Us)
+
 
