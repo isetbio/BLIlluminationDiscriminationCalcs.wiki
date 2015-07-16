@@ -14,7 +14,7 @@ Because human performance at the light levels we are working at is not limited b
 
 ###Converting RGB Images to Isetbio Optical Images
 
-The first step for the calculation is to convert the RGB images into optical images.  These optical images will be converted to sensor images on the run so that different types of sensors can be used at will.  The optical image settings used will the default 'human' setting in 'oiCreate.m'.
+The first step is to convert the RGB images used into optical images.  These optical images will be converted to sensor images on the run so that different types of sensors can be used at will.  The optical image settings used will the default 'human' setting in 'oiCreate.m'.
 
 Image data is stored in folders label by color in /ColorShare1/Users/Shared/Matlab/Analysis/BLIlluminationDiscriminationCalcs/Data/ImageData.  Scenes and optical images generated will be cached and stored in similar folders under the 'Data' parent directory.  
 
