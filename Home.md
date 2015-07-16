@@ -10,7 +10,7 @@ This goal of this project is implement a computational observer model for psycho
 
 * [The Psychophysical Experiment](Psychophysical Experiment). A description of the basic psychophysical experiment we want to model is provided here.
 
-* [First Order Model](First Order Model).
+* [First Order Model](First Order Model).  This calculation predicts performance in the psychophysical experiment for a computational observer located at the level of the cone isomerizations.  It contains a rudimentary model of eye movements, in that results for different sampled eye positions are averaged.
 
 ## Etc
 
