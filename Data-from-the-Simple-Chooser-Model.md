@@ -1,16 +1,16 @@
 Note that the data set generated below is using the volt data from the sensor images.  The photon data set is still being generated.
 
-### Individual Threshholds for Blue Illumination Data Set
-![Individual Threshholds for Blue Illumination Data Set](https://raw.githubusercontent.com/isetbio/BLIlluminationDiscriminationCalcs/master/Code/html/runAllCalculations_01.png)
+### Individual Thresholds for Blue Illumination Data Set for Single Position
+![Individual Thresholds for Blue Illumination Data Set](https://raw.githubusercontent.com/isetbio/BLIlluminationDiscriminationCalcs/master/WikiFigures/ModelFigures/ThresholdsForBlue.png)
 
-### Individual Threshholds for Green Illumination Data Set
-![Individual Threshholds for Green Illumination Data Set](https://raw.githubusercontent.com/isetbio/BLIlluminationDiscriminationCalcs/master/Code/html/runAllCalculations_03.png)
+### Individual Thresholds for Green Illumination Data Set for Single Position
+![Individual Thresholds for Green Illumination Data Set](https://raw.githubusercontent.com/isetbio/BLIlluminationDiscriminationCalcs/master/WikiFigures/ModelFigures/ThresholdsForGreen.png)
 
-### Individual Threshholds for Yellow Illumination Data Set
-![Individual Threshholds for Yellow Illumination Data Set](https://raw.githubusercontent.com/isetbio/BLIlluminationDiscriminationCalcs/master/Code/html/runAllCalculations_04.png)
+### Individual Thresholds for Yellow Illumination Data Set for Single Position
+![Individual Thresholds for Yellow Illumination Data Set](https://raw.githubusercontent.com/isetbio/BLIlluminationDiscriminationCalcs/master/WikiFigures/ModelFigures/ThresholdsForYellow.png)
 
-### Individual Threshholds for Red Illumination Data Set
-![Individual Threshholds for Red Illumination Data Set](https://raw.githubusercontent.com/isetbio/BLIlluminationDiscriminationCalcs/master/Code/html/runAllCalculations_02.png)
+### Individual Thresholds for Red Illumination Data Set for Single Position
+![Individual Thresholds for Red Illumination Data Set](https://raw.githubusercontent.com/isetbio/BLIlluminationDiscriminationCalcs/master/WikiFigures/ModelFigures/ThresholdsForRed.png)
 
-### Combined Threshholds
-![Combined Threshholds](https://raw.githubusercontent.com/isetbio/BLIlluminationDiscriminationCalcs/master/Code/html/runAllCalculations_05.png)
+### Combined Thresholds Averaged Over All Positions
+![Combined Thresholds](https://raw.githubusercontent.com/isetbio/BLIlluminationDiscriminationCalcs/master/WikiFigures/ModelFigures/Avg%20Model%20Data.png)
