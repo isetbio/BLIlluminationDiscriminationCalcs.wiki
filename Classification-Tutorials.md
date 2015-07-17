@@ -40,17 +40,7 @@ For the SVM, we tried two methods of training.  One was to train the SVM with da
 
 The second method was to train a separate SVM for each noise level.  This seemed to us like it would optimize performance, but in practice it isn't clear that the SVM can learn well when noise levels are huge.
 
-In both the positive
-and negative perturbation directions, the method of training a new SVM
-for each noise level (TpN) performed worse in high dimensions of 1000 and
-10000.  This is noticeable at k = 100 and k = 10000.  Both the TpN and
-non-TpN show a pattern of increasing classification accuracy as the
-dimensionality increases.  The behavior of the TpN method relative to the
-non-TpN method is different for the orthogonal case.  Here, the TpN
-performs with high classification accuracy at k <= 100 for all
-dimensions, a behavior not present in the positive and negative cases.
-Additionally, while the TpN accuracy increases with dimensionality, the
-non-TpN accuracy actually decreases with increased dimensionality.
+In both the positive and negative perturbation directions, the method of training a new SVM for each noise level (TpN) performed worse starting at k = 100. This is consistent across all dimensions. The non-TpN shows a pattern of increasing classification accuracy as the dimensionality increases. This also present in the TpN to a lesser extent and stops when the dimensionality is 10000, where it drops to 50%.  In the orthogonal direction, the behavior of the TpN relative to non-TpN is the same, with the non-TpN outperforming its counterpart at all noise levels and dimensionalities.  The noticeable difference in this case is that the TpN performance increases with dimensionality.  Unlike the negative and positive directions, there is no drop off to 50% at k = 100 for dimensionality 10000.  Additionally, the non-TpN maintains a consistent performance pattern for all three perturbation directions.  The TpN version is consistent for negative and positive.  The orthogonal direction causes a slight difference in performance.  At k = 100 and dimensionality 10, the orthogonal case is missing a dip below 50% performance that is present in the other two directions.  It also does not go to 50% performance at dimensionality 10000 as previously mentioned.
 
 Figures for SVM Trained per Noise Level: [Full Figures](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Figures-for-SVM-Trained-per-Noise-Level)
 
