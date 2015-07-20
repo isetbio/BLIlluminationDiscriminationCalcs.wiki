@@ -50,4 +50,4 @@ An interesting effect that came with high dimensionality is the 'stratification'
 
 Figures related to the stratification: [Here](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Poisson-Noise-Stratification-in-High-Dimensions)
 
-The entire set of figures similar to the ones above can be found in the HyperplaneFigs folders in each of the SVM directories in the tutorial: [Classifer tutorials](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/tree/master/tutorials/ClassifiersInHighDimensions)
+The entire set of figures similar to the ones above are available as pdf's in the HyperplaneFigs folders in each of the SVM directories in the tutorial: [Classifer tutorials](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/tree/master/tutorials/ClassifiersInHighDimensions)
