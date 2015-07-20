@@ -22,7 +22,7 @@ The function 'convertRBGImagesToSceneFiles.m' will convert all images into scene
 
 The next step is to convert the scenes into optical images.  These optical images will be converted to sensor images during the run so that different types of sensors can be used at will.  The optical image setting used are the default 'human' setting in 'oiCreate.m'.
 
-scene data is stored in folders label by color in the SceneData folder on the same path.  Optical images generated will be cached and stored in a similar folder under the 'Data' parent directory.  
+Scene data is stored in folders label by color in the SceneData folder on the same path.  Optical images generated will be cached and stored in a similar folder under the 'Data' parent directory.  
 
 The function 'convertScenesToOpticalimages.m' will load the corresponding scenes and convert them to optical images.  This function also has a forceCompute flag and takes calcParams as an input.
 
