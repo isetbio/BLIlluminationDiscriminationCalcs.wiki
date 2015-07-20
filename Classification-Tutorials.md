@@ -45,9 +45,9 @@ In all cases, performance of the linear classifiers asymptotes to 50% as the noi
 
 A second observation is that the non-TpN classifier shows a pattern of increasing classification accuracy as the dimensionality increases. This is consistent with the idea that as the dimensionality increases, we are in effect getting more data with roughly the same amount of information per dimension, so that in principle it is possible to average out the noise more effectively. An increase in performance with dimensionality is also seen in some cases with the TpN classifiers.
 
-[Figures for SVM NOT Trained per Noise Level](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Full-Figures-for-SVM-NOT-Trained-per-Noise-Level).  These figures show the results when the SVM is trained on a single (low) noise level case.
+[Figures for SVM NOT Trained per Noise Level (non-TpN)](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Full-Figures-for-SVM-NOT-Trained-per-Noise-Level).  These figures show the results when the SVM is trained on a single (low) noise level case.
 
-[Figures for SVM Trained per Noise Level](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Figures-for-SVM-Trained-per-Noise-Level).  These figures show percent correct versus noise level when the SVM is trained separately at each noise level.
+[Figures for SVM Trained per Noise Level (TpN)](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Figures-for-SVM-Trained-per-Noise-Level).  These figures show percent correct versus noise level when the SVM is trained separately at each noise level.
 
 #Linear classifiers in a bit more detail
 
