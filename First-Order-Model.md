@@ -28,7 +28,9 @@ The function 'convertScenesToOpticalimages.m' will load the corresponding scenes
 
 ###Generating Data Using the Simple Chooser Model  
 
-This part of the calculation is run entirely through the 'sensorImageSimpleChooserModel.m'.  This function takes in calcParams to define the number of iterations to test the model per illumination level/ k-value combination.  It also takes in a boolean flag that decides whether to run the model over all four color illuminations.  If set to false, it is necessary to provide an integer corresponding to the desired color for analyzation.  Color values are defined in the function documentation.
+This part of the calculation is run entirely through the 'sensorImageSimpleChooserModel.m'.  This function takes in calcParams to define the number of iterations to test the model per illumination level/ k-value combination.  Additionally, a numerical flag is used to decide what colors to run the model on.  0 tells the model to run for all four directions.  Color values are defined in the function documentation.
+
+Our model decides which comparison to choose based on the Euclidian distance between the target and comparison isomerization images.  Additionally, the rendering process used to generate the images does not guarantee exact pixel to pixel equivalence between images rendered.  Therefore, to address this 'pixel noise', we choose our target from a pool of the same image rendered several times.
 
 ### Interpreting Data from the Simple Chooser Model
 
