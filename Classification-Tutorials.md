@@ -19,8 +19,7 @@ Performance for the Poisson and Poisson approximated with a Gasussian were simil
 
 For the positive and negative test excursions, performance for the Poisson case reach asymptotes different from 50% as noise increased, with the effect becoming more exaggerated as dimensionality increased.  For example, classification performance was approximately 90% for stimulus dimension 10000, for the highest k studied (100000).  For the negative test excursion, the asymptote was approximately 10% rather than 90%.
 
-Here are links to figures showing percent correct for the various cases discussed above.
-[Full Figures](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Full-Figures-for-Euclidian-Distance).
+Here are [figures](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Full-Figures-for-Euclidian-Distance) showing percent correct for the various cases discussed above.
 
 These results make sense when considering that the Poisson distribution
 scales with the length of the mean.  In the orthogonal case, especially
