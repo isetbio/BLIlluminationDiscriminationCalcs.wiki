@@ -8,7 +8,7 @@ In both scripts, two stimulus classes are defined.  We start with the comparison
 
 The two classes to be discriminated are specified as noisy draws from the comparison and test distributions.  Noise can be iid Gaussian, Poisson or the Gaussian approximation to the Poisson (Gaussian with standard deviation in each dimension set to the mean in that dimension).  In addition, we have a parameter that scales the size of the noise.  Setting the noise scaling parameter (k) to k=1 makes the standard deviation of the noise roughly equal to the distance between the mean of the comparison and test vectors.  The tutorial scripts themselves provide more detail, and may be of interest to those learning about machine classification particularly as applied to modeling human performance.
 
-##Distance-Based classifier
+###Distance-Based classifier
 
 The distance-based classifier models an experiment where a draw from the comparison is provided, along with another draw from the comparison and a draw from the test.  The classifier tries to decide which of the latter two is from the comparison distribution and works in a memoryless fashion.  On each trial, the distance between the known (first) comparison and the other two stimuli is computed, and the classifier chooses the one that has the smallest distance.  It is correct if this is the second draw from the comparison.  We have only explored the Euclidean distance metric in any detail, although the code implements other metrics as well.
 
@@ -31,7 +31,7 @@ also scaled accordingly.  Therefore, when the Poisson noise is multiplied by the
 noise factor k, one of the noise distributions must grows faster in variance than the
 other.  This means that there is an increasing separation between draws from the two categories with increasing noise factor, because the more extreme draws tend to belong to one class.  The distance based classifier can take advantage of this information, but in one case (the negative excursion) it gets the sign of the classification backwards.
 
-##Linear Classifier
+###Linear Classifier
 
 The tutorial script uses Matlab's implementation of a support vector machine (SVM) to train and use a linear classifier.  Here we imagine that the psychophysical experiment is a classification experiment, where one stimulus from either the comparison or test distribution is presented on each trial and the subject indicates which.  The classifier is trained using a training data set with equal number of draws from comparison and test distributions and evaluated using a separate data set.  The same conditions as for the distance-based classifier are explored.
 
@@ -49,7 +49,7 @@ A second observation is that the non-TpN classifier shows a pattern of increasin
 
 [Figures for SVM Trained per Noise Level (TpN)](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Figures-for-SVM-Trained-per-Noise-Level).  These figures show percent correct versus noise level when the SVM is trained separately at each noise level.
 
-#Linear classifiers in a bit more detail
+####Linear classifiers in a bit more detail
 
 An interesting effect that came with high dimensionality is the 'stratification' of Poisson noise.  This effect only occurs when the dimensionality is 10000 and only in the negative and positive perturbation directions.  When training a new SVM per noise level, this effects starts occurring at dimensionality = 1000.  We are not clear on the cause of this effect.  This effect is only present in the Poisson noise case and does not seem to be unique to the two arbitrary axes we chose to view the high dimensional data, as the effect can be seen when plotting with other sets of axes.  It also appears at all noise levels.  It should be also noted that the lack of stratification in the orthogonal direction is occurs only when the vector space has been transformed to use the vectors forming the hyperplane as a basis.  In the original basis, this effect is present in all three directions.
 
