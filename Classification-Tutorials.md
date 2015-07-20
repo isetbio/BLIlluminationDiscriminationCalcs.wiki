@@ -52,6 +52,4 @@ Figures related to the stratification: [Here](https://github.com/isetbio/BLIllum
 
 The entire set of figures similar to the ones above are available as pdf's in the HyperplaneFigs folders in each of the SVM directories in the tutorial: [Classifer tutorials](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/tree/master/tutorials/ClassifiersInHighDimensions)
 
-A final observation is that the hyperplanes for the SVM's trained at each noise level do not always split the data through the mean.  This results in lopsided division of the data. 
-
-[Examples](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Lopsided-Hyperplanes)
+A final observation is that the hyperplanes for the SVM's trained at each noise level do not always split the data through the mean.  This results in lopsided division of the data: [Examples](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Lopsided-Hyperplanes)
