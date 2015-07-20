@@ -19,7 +19,7 @@ Performance for the Poisson and Poisson approximated with a Gasussian were simil
 
 For the positive and negative test excursions, performance for the Poisson case reach asymptotes different from 50% as noise increased, with the effect becoming more exaggerated as dimensionality increased.  For example, classification performance was approximately 90% for stimulus dimension 10000, for the highest k studied (100000).  For the negative test excursion, the asymptote was approximately 10% rather than 90%.
 
-[Figures](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Full-Figures-for-Euclidian-Distance).  These figures show percent correct versus noise level for the various cases discussed above.
+[Performance figures for distance-based classifier](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Full-Figures-for-Euclidian-Distance).  These figures show percent correct versus noise level for the various cases discussed above.
 
 These results make sense when considering that the Poisson distribution
 scales with the length of the mean.  In the orthogonal case, especially
@@ -45,11 +45,13 @@ In all cases, performance of the linear classifiers asymptotes to 50% as the noi
 
 A second observation is that the non-TpN classifier shows a pattern of increasing classification accuracy as the dimensionality increases. This is consistent with the idea that as the dimensionality increases, we are in effect getting more data with roughly the same amount of information per dimension, so that in principle it is possible to average out the noise more effectively. An increase in performance with dimensionality is also seen in some cases with the TpN classifiers.
 
-[Figures for SVM NOT Trained per Noise Level (non-TpN)](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Full-Figures-for-SVM-NOT-Trained-per-Noise-Level).  These figures show the results when the SVM is trained on a single (low) noise level case.
+[Performance figures for SVM linear classifier, NOT Trained per Noise Level (non-TpN)](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Full-Figures-for-SVM-NOT-Trained-per-Noise-Level).  These figures show the results when the SVM is trained on a single (low) noise level case.
 
-[Figures for SVM Trained per Noise Level (TpN)](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Figures-for-SVM-Trained-per-Noise-Level).  These figures show percent correct versus noise level when the SVM is trained separately at each noise level.
+[Performance figures for SVM linear classifier, trained per Noise Level (TpN)](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Figures-for-SVM-Trained-per-Noise-Level).  These figures show percent correct versus noise level when the SVM is trained separately at each noise level.
 
 ####Linear classifiers in a bit more detail
+
+We looked in a little more detail at how the linear classifiers are working.
 
 An interesting effect that came with high dimensionality is the 'stratification' of Poisson noise.  This effect only occurs when the dimensionality is 10000 and only in the negative and positive perturbation directions.  When training a new SVM per noise level, this effects starts occurring at dimensionality = 1000.  We are not clear on the cause of this effect.  This effect is only present in the Poisson noise case and does not seem to be unique to the two arbitrary axes we chose to view the high dimensional data, as the effect can be seen when plotting with other sets of axes.  It also appears at all noise levels.  It should be also noted that the lack of stratification in the orthogonal direction is occurs only when the vector space has been transformed to use the vectors forming the hyperplane as a basis.  In the original basis, this effect is present in all three directions.
 
