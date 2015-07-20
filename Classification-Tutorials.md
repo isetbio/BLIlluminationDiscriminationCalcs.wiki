@@ -49,6 +49,8 @@ A second observation is that the non-TpN classifier shows a pattern of increasin
 
 [Figures for SVM Trained per Noise Level](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Figures-for-SVM-Trained-per-Noise-Level).  These figures show percent correct versus noise level when the SVM is trained separately at each noise level.
 
+#Linear classifiers in a bit more detail
+
 An interesting effect that came with high dimensionality is the 'stratification' of Poisson noise.  This effect only occurs when the dimensionality is 10000 and only in the negative and positive perturbation directions.  When training a new SVM per noise level, this effects starts occurring at dimensionality = 1000.  We are not clear on the cause of this effect.  This effect is only present in the Poisson noise case and does not seem to be unique to the two arbitrary axes we chose to view the high dimensional data, as the effect can be seen when plotting with other sets of axes.  It also appears at all noise levels.  It should be also noted that the lack of stratification in the orthogonal direction is occurs only when the vector space has been transformed to use the vectors forming the hyperplane as a basis.  In the original basis, this effect is present in all three directions.
 
 Figures related to the stratification: [Here](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Poisson-Noise-Stratification-in-High-Dimensions)
