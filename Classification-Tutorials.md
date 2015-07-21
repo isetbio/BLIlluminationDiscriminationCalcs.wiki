@@ -53,10 +53,12 @@ A second observation is that the non-TpN classifier shows a pattern of increasin
 
 We looked in a little more detail at how the linear classifiers are working, by examining the classification boundaries found by the SVM.
 
+[These figures](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Lopsided-Hyperplanes) show the classification boundaries for k = 100 and dimensionality 1000, for the orthogonal test perturbation.
+
 An interesting effect that came with high dimensionality is the 'stratification' of Poisson noise.  This effect only occurs when the dimensionality is 10000 and only in the negative and positive perturbation directions.  When training a new SVM per noise level, this effects starts occurring at dimensionality = 1000.  We are not clear on the cause of this effect.  This effect is only present in the Poisson noise case and does not seem to be unique to the two arbitrary axes we chose to view the high dimensional data, as the effect can be seen when plotting with other sets of axes.  It also appears at all noise levels.  It should be also noted that the lack of stratification in the orthogonal direction is occurs only when the vector space has been transformed to use the vectors forming the hyperplane as a basis.  In the original basis, this effect is present in all three directions.
 
 Figures related to the stratification: [Here](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Poisson-Noise-Stratification-in-High-Dimensions)
 
 The entire set of figures similar to the ones above are available as pdf's in the HyperplaneFigs folders in each of the SVM directories in the tutorial: [Classifer tutorials](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/tree/master/tutorials/ClassifiersInHighDimensions)
 
-A final observation is that the hyperplanes for the SVM's trained at each noise level do not always split the data through the mean.  This results in lopsided division of the data: [Examples](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Lopsided-Hyperplanes)
+A final observation is that the hyperplanes for the SVM's trained at each noise level do not always split the data through the mean.  This results in lopsided division of the data: [Examples]
