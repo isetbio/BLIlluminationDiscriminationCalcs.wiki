@@ -1,5 +1,6 @@
-##Hyperplanes for the Negative Perturbation
-These are trained for each noise level
+##Hyperplanes for the Orthogonal Perturbation
+
+The top set were trained with a single noise level (non-TpN), while the bottom set were trained for the noise level (k = 100) shown (TpN).  Both are for dimsionality 1000.
 
 
 
