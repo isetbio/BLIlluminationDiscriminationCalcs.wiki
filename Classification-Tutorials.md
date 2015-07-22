@@ -12,6 +12,8 @@ The two classes to be discriminated are specified as noisy draws from the compar
 
 The distance-based classifier models an experiment where a draw from the comparison is provided, along with another draw from the comparison and a draw from the test.  The classifier tries to decide which of the latter two is from the comparison distribution and works in a memoryless fashion.  On each trial, the distance between the known (first) comparison and the other two stimuli is computed, and the classifier chooses the one that has the smallest distance.  It is correct if this is the second draw from the comparison.  We have only explored the Euclidean distance metric in any detail, although the code implements other metrics as well.
 
+The [ distanceBasedClassifierTutorial ](http://isetbio.github.io/BLIlluminationDiscriminationCalcs/tutorialdocs/classifiers/distanceBasedClassifierTutorial/distanceBasedClassifierTutorial.html) is published here.
+
 For the Euclidian measure, across all three directions for the test
 vector (positive, negative, orthogonal) performance for iid Gaussian noise approached fifty percent as the noise factor k increased. In all three directions, the drop to 50% happened for k about 100 (p > 0.05) and this was true for all dimensions of the stimulus space studied (10 through 10000).
 
