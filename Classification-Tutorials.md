@@ -37,6 +37,8 @@ other.  This means that there is an increasing separation between draws from the
 
 The tutorial script uses Matlab's implementation of a support vector machine (SVM) to train and use a linear classifier.  Here we imagine that the psychophysical experiment is a classification experiment, where one stimulus from either the comparison or test distribution is presented on each trial and the subject indicates which.  The classifier is trained using a training data set with equal number of draws from comparison and test distributions and evaluated using a separate data set.  The same conditions as for the distance-based classifier are explored.
 
+The [ linearClassifierTutorial ](http://isetbio.github.io/BLIlluminationDiscriminationCalcs/tutorialdocs/classifiers/linearClassifierTutorial/linearClassifierTutorial.html) is published here.
+
 A feature of a linear classifier is that it will not be able to take advantage of a difference in noise variance the way the distance-based classifier can.  So we do expect performance for the linear classifiers to asymptote to 50% as the noise variance increases.
 
 For the SVM linear classifiers, we tried two methods of training.  One was to train the SVM with data at the adjusted k = 1 value and use the same SVM for classifying data from all noise levels.  This basically trains in a relatively low noise regime where there is plenty of signal to train the classifier.  As noise increases, we expect this to continue to work pretty well, because the best hyperplane separating the two classes seems unlikely to shift much as we simply amplify the noise.
