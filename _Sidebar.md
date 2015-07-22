@@ -2,3 +2,5 @@
   * [Classification Tutorials](Classification Tutorials)
   * [Psychophysical Experiment](Psychophysical Experiment)
   * [First Order Model](First Order Model)
+* [Tutorial Listings](Tutorials)
+* [Validation Listings](Validation Results)
