@@ -3,9 +3,9 @@ This page serves a technical overview of the project.  The main functions that t
 
 The project has the following folders
 * tutorials - Tutorial scripts organized according to topic.  
-* scripts - Production scripts that implement model calculations, organized according to model version.
+* [scripts](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Technical-Overview#scripts) - Production scripts that implement model calculations, organized according to model version.
 * validation - validation code.  Key subdirectory has scripts which contain unit test scripts for various things.
-* Toolbox - Toolbox containing subfunctions used in other routines.
+* [toolbox] - Toolbox containing subfunctions used in other routines.
 * WikiFigures - Figures for the wiki get moved in here for easy access.
 * psychophysics - Publications and data related to the psychophysical experiment we are modeling.
 
@@ -20,7 +20,7 @@ This function will load any calcParam files stored in the 'Queue' directory defi
 ###/firstordermodel/runAllCalculations
 This function will run the entire model using the calcParams defined in the function itself.  Edit the fields appropriately to run the desired simulation.  
 
-##Toolbox
+##toolbox
 ###/CalcParams/createCalcParams
 This function generates calcParams structs and saves them to the 'Queue' directory.  This allows the user to create a set of different calculations and run them all using runAllCalcFromQueue.  Full documentation on the fields in a calcParam struct can be found in this function.
 
