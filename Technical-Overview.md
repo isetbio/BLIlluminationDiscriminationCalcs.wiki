@@ -12,6 +12,9 @@ This page serves a technical overview of the project.  The main functions that t
 * getMeanThresholdFromMultiSample.m
 * thresholdPlotter.m
 
+**/Toolbox/Utilities**
+* setPrefsForBLIlluminationDiscriminationCalcs.m
+
 #Function Descriptions
 
 ###runAllCalcFromQueue
@@ -28,3 +31,6 @@ This function will calculate the mean thresholds of a desired set of data.  Spec
 
 ###thresholdPlotter
 This function provides a text based user interface in the command window, allowing the user to plot desired plots of pre-calculated simulations as well as individual psychometric fits for specific illumination/noise level combinations.  **This is currently a work in progress.**
+
+###setPrefsForBLIlluminationDiscriminationCalcs
+Edit this file to change where the local cache data should be saved.
