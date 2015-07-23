@@ -21,7 +21,7 @@ This function will load any calcParam files stored in the 'Queue' directory defi
 This function will run the entire model using the calcParams defined in the function itself.  Edit the fields appropriately to run the desired simulation.  
 
 ###createCalcParams
-This function generates calcParams structs and saves them to the 'Queue' directory.  This allows the user to create a set of different calculations and run them all using runAllCalcFromQueue.
+This function generates calcParams structs and saves them to the 'Queue' directory.  This allows the user to create a set of different calculations and run them all using runAllCalcFromQueue.  Full documentation on the fields in a calcParam struct can be found in this function.
 
 ###getMeanThresholdFromMultiSample
 This function will calculate the mean thresholds of a desired set of data.  Specify the calculation ID's in a cell of strings.  Note that the individual thresholds of the desired calculations must be pre-calculated.  This can be done through runAllCalculations and setting only the CALC_THRESH field to true.
