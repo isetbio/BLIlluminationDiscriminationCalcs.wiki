@@ -1,0 +1,2 @@
+### Combined Thresholds Averaged Over All Positions
+![Combined Thresholds](https://raw.githubusercontent.com/isetbio/BLIlluminationDiscriminationCalcs/master/WikiFigures/ModelFigures/Avg%20Model%20Data.png)
