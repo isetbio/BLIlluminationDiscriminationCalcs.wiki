@@ -11,36 +11,24 @@ The project has the following folders
 
 Key things in these folders are described below.
 
-**/ToolBox**
-* runAllCalcFromQueue.m
-* runAllCalculations.m
-
-**/ToolBox/CalcParams**
-* createCalcParams.m
-
-**/ToolBox/Thresholds**
-* getMeanThresholdFromMultiSample.m
-* thresholdPlotter.m
-
-**/Toolbox/Utilities**
-* setPrefsForBLIlluminationDiscriminationCalcs.m
-
 #Function Descriptions
 
-###runAllCalcFromQueue
+##scripts
+###/firstordermodel/runAllCalcFromQueue
 This function will load any calcParam files stored in the 'Queue' directory defined in 'Toolbox/Utilities/setPrefsForBLIlluminationDiscriminationCalcs.m'.  If no files exist, it will wait until calcParams are set.  Pressing any key while it is waiting will exit the program.
 
-###runAllCalculations
+###/firstordermodel/runAllCalculations
 This function will run the entire model using the calcParams defined in the function itself.  Edit the fields appropriately to run the desired simulation.  
 
-###createCalcParams
+##Toolbox
+###/CalcParams/createCalcParams
 This function generates calcParams structs and saves them to the 'Queue' directory.  This allows the user to create a set of different calculations and run them all using runAllCalcFromQueue.  Full documentation on the fields in a calcParam struct can be found in this function.
 
-###getMeanThresholdFromMultiSample
+###/Thresholds/getMeanThresholdFromMultiSample
 This function will calculate the mean thresholds of a desired set of data.  Specify the calculation ID's in a cell of strings.  Note that the individual thresholds of the desired calculations must be pre-calculated.  This can be done through runAllCalculations and setting only the CALC_THRESH field to true.
 
-###thresholdPlotter
+###/Thresholds/thresholdPlotter
 This function provides a text based user interface in the command window, allowing the user to plot desired plots of pre-calculated simulations as well as individual psychometric fits for specific illumination/noise level combinations.  **This is currently a work in progress.**
 
-###setPrefsForBLIlluminationDiscriminationCalcs
+###/Utilities/setPrefsForBLIlluminationDiscriminationCalcs
 Edit this file to change where the local cache data should be saved.
