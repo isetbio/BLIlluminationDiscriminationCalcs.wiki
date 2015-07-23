@@ -1,5 +1,13 @@
 #Introduction
-This page serves a technical overview of the project.  The main functions that the user should be interacting with will be introduced here.  The list of functions and their locations are listed as follows.
+This page serves a technical overview of the project.  The main functions that the user should be interacting with will be introduced here, together with information about how things are organized within the overall project.
+
+The project has the following folders
+* tutorials - Tutorial scripts organized according to topic.  
+* scripts - Production scripts that implement model calculations, organized according to model version.
+* validation - validation code.  Key subdirectory has scripts which contain unit test scripts for various things.
+* Toolbox - Toolbox containing subfunctions used in other routines.
+* WikiFigures - Figures for the wiki get moved in here for easy access.
+* publications - Publications and data related to the psychophysical experiment we are modeling.
 
 **/ToolBox**
 * runAllCalcFromQueue.m
