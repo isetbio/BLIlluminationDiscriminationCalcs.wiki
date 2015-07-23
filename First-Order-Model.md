@@ -2,7 +2,7 @@
 
 We used ISETBIO to analyze how computational observer performance in the illumination discrimination task depends on the color direction of the illumination change.  We started with what we might call a first order calculation, considering the information available in the cone isomerization rates.
 
-The entire calculation process is handled in the 'runAllCalculations.m' file located in Toolbox.  This page describes the steps in the calculation.  These are
+The entire calculation process is handled in the 'runAllCalculations.m' file located in the project's firstordermodel/scripts folder.  This page describes the steps in the calculation.  These are
 
 * Convert stimulus RGB images to ISETBIO scenes.
 * Compute the optical (retinal) image from the scene.
@@ -10,7 +10,9 @@ The entire calculation process is handled in the 'runAllCalculations.m' file loc
 * Apply a classifier to compute percent correct for psychophysical stimuli.
 * Fit psychometric functions to the computed percent correct data to extract thresholds.
 
-Because human performance at the light levels we are working at is not limited by isomerization noise, we have to add a parameter that scales up the noise.  This parameter, in essence, models an omnibus loss of information by post-receptoral processes.  The calculations are done for a number of values of this parameter, and we find the value that provides a good overall fit to the human data. 
+Because human performance at the light levels we are working at is not limited by isomerization noise, we have to add a parameter that scales up the noise.  This parameter, in essence, models an omnibus loss of information by post-receptoral processes.  The calculations are done for a number of values of this parameter, and we find the value that provides a good overall fit to the human data.
+
+Some practical details about how the code gets its parameters and what you need to do to get it to reproduce the results reported here are described on [this page](FirstOrderModelManuel).
 
 ###Converting RGB Images to Isetbio Scenes
 
