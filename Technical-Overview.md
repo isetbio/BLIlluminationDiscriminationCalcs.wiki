@@ -6,7 +6,7 @@ The project has the following folders
 * [scripts](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Technical-Overview#scripts) - Production scripts that implement model calculations, organized according to model version.
 * validation - validation code.  Key subdirectory has scripts which contain unit test scripts for various things.
 * [toolbox](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Technical-Overview#toolbox) - Toolbox containing subfunctions used in other routines.
-* WikiFigures - Figures for the wiki get moved in here for easy access.
+* wikiFigures - Figures for the wiki get moved in here for easy access.
 * psychophysics - Publications and data related to the psychophysical experiment we are modeling.
 
 Key things in these folders are described below.
