@@ -12,7 +12,7 @@ The entire calculation process is handled in the 'runAllCalculations.m' file loc
 
 Because human performance at the light levels we are working at is not limited by isomerization noise, we have to add a parameter that scales up the noise.  This parameter, in essence, models an omnibus loss of information by post-receptoral processes.  The calculations are done for a number of values of this parameter, and we find the value that provides a good overall fit to the human data.
 
-Some practical details about how the code gets its parameters and what you need to do to get it to reproduce the results reported here are described on [this page](FirstOrderModelManuel).
+See the technical section in the side bar menu for information on the implementation, how to run stuff, etc.
 
 ###Converting RGB Images to Isetbio Scenes
 
