@@ -12,6 +12,8 @@ This page serves a technical overview of the project.  The main functions that t
 * getMeanThresholdFromMultiSample.m
 * thresholdPlotter.m
 
+#Function Descriptions
+
 ###runAllCalcFromQueue
 This function will load any calcParam files stored in the 'Queue' directory defined in 'Toolbox/Utilities/setPrefsForBLIlluminationDiscriminationCalcs.m'.  If no files exist, it will wait until calcParams are set.  Pressing any key while it is waiting will exit the program.
 
