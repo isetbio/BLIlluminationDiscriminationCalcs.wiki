@@ -1,0 +1,1 @@
+This goes over how to set up the project locally.
