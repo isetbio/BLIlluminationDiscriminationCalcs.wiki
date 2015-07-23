@@ -7,7 +7,7 @@ The project has the following folders
 * validation - validation code.  Key subdirectory has scripts which contain unit test scripts for various things.
 * Toolbox - Toolbox containing subfunctions used in other routines.
 * WikiFigures - Figures for the wiki get moved in here for easy access.
-* publications - Publications and data related to the psychophysical experiment we are modeling.
+* psychophysics - Publications and data related to the psychophysical experiment we are modeling.
 
 Key things in these folders are described below.
 
