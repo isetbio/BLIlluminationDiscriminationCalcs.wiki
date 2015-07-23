@@ -9,6 +9,8 @@ The project has the following folders
 * WikiFigures - Figures for the wiki get moved in here for easy access.
 * publications - Publications and data related to the psychophysical experiment we are modeling.
 
+Key things in these folders are described below.
+
 **/ToolBox**
 * runAllCalcFromQueue.m
 * runAllCalculations.m
