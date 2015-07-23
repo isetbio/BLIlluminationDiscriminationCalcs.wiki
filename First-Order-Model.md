@@ -2,7 +2,7 @@
 
 We used ISETBIO to analyze how computational observer performance in the illumination discrimination task depends on the color direction of the illumination change.  We started with what we might call a first order calculation, considering the information available in the cone isomerization rates.
 
-The entire calculation process is handled in the 'runAllCalculations.m' file.  This page describes the steps in the calculation.  These are
+The entire calculation process is handled in the 'runAllCalculations.m' file located in Toolbox.  This page describes the steps in the calculation.  These are
 
 * Convert stimulus RGB images to ISETBIO scenes.
 * Compute the optical (retinal) image from the scene.
@@ -14,26 +14,28 @@ Because human performance at the light levels we are working at is not limited b
 
 ###Converting RGB Images to Isetbio Scenes
 
-The first step is to convert the RGB images into Isetbio scenes.  The scene describes our image data in terms of photons.  This photon data will eventually be used to calculate isomerizations.  The data for the images are stored in the ImageData folder on the path defined by 'setPrefsForBLIlluminationDiscriminationCalcs.m'.  They are separated by illumination color.
+The first step is to convert the RGB images into ISETBIO scenes.  The scene describes our image data in terms of photons.  This photon data will eventually be used to calculate isomerizations.  The data for the images are stored in the ImageData folder on the path defined by 'ToolBox/Utilities/setPrefsForBLIlluminationDiscriminationCalcs.m'.  They are separated by illumination color.
 
-The function 'convertRBGImagesToSceneFiles.m' will convert all images into scenes.  There is a forceCompute flag which will force the function to overwrite any existing files.  Destination folders are automatically generated if not found.  The scenes are generated through the Isetbio function 'sceneFromFile.m'.  Refer to this function for more information.  The calcParam input defines some settings when running the conversion, such as the spectrum sampling vector.  This input contains parameters for the entire calculation, and many are not used in this function.  For an example, look in 'runAllCalculations.m'. 
+The function 'ToolBox/SimpleChooserModel/convertRBGImagesToSceneFiles.m' will convert all images into scenes.  There is a forceCompute flag which will force the function to overwrite any existing files.  Destination folders are automatically generated if not found.  The scenes are generated through the ISETBIO function 'sceneFromFile.m'.  Refer to this function for more information.  The calcParam input defines some settings when running the conversion, such as the spectrum sampling vector.  This input contains parameters for the entire calculation, and many are not used in this function.  For an example, look in 'runAllCalculations.m'. 
 
 ###Converting Scenes to Optical Images
 
-The next step is to convert the scenes into optical images.  These optical images will be converted to sensor images during the run so that different types of sensors can be used at will.  The optical image setting used are the default 'human' setting in 'oiCreate.m'.
+The next step is to convert the scenes into optical images.  These optical images will be converted to sensor images when running the model so that different types of sensors can be used at will.  The optical image setting used are the default 'human' setting in the ISETBIO function 'oiCreate.m'.
 
 Scene data is stored in folders label by color in the SceneData folder on the same path.  Optical images generated will be cached and stored in a similar folder under the 'Data' parent directory.  
 
-The function 'convertScenesToOpticalimages.m' will load the corresponding scenes and convert them to optical images.  This function also has a forceCompute flag and takes calcParams as an input.
+The function 'ToolBox/SimpleChooserModel/convertScenesToOpticalimages.m' will load the corresponding scenes and convert them to optical images.  This function also has a forceCompute flag and takes calcParams as an input.
 
 ###Generating Data Using the Simple Chooser Model  
 
-This part of the calculation is run entirely through the 'sensorImageSimpleChooserModel.m'.  This function takes in calcParams to define the number of iterations to test the model per illumination level/ k-value combination.  Additionally, a numerical flag is used to decide what colors to run the model on.  0 tells the model to run for all four directions.  Color values are defined in the function documentation.
+This part of the calculation is run entirely through 'ToolBox/SimpleChooserModel/sensorImageSimpleChooserModel.m'.  This function takes in calcParams to define the number of iterations to test the model per illumination level/k-value combination.  The calcParams also define properties of the sensor.  Additionally, a numerical flag is used to decide what colors to run the model on.  0 tells the model to run for all four directions.  Color values are defined in the function documentation.
 
-Our model decides which comparison to choose based on the Euclidian distance between the target and comparison isomerization images.  Additionally, the rendering process used to generate the images does not guarantee exact pixel to pixel equivalence between images rendered.  Therefore, to address this 'pixel noise', we choose our target from a pool of the same image rendered several times.
+Our model will generate the ISETBIO sensor images using the cached optical images.  One target image and two comparisons will be generated.  As in the psychophysical experiment, one of the comparisons is the identical illumination as the target.  The rendering process used to generate the images does not guarantee exact pixel to pixel equivalence between images rendered.  Therefore, to address this 'pixel noise', we choose our target and the identical comparison from a pool of the same image rendered several times.
+
+The model will add Poisson noise to simulate uneven photon arrival rates.  This Poisson noise is scaled by the Kp factor.  If Kg is defined to be greater than 0, Gaussian noise with the standard deviation equal to the square root of the mean of the pool of target images will be added.  The two noise types can be added individually or concurrently.  Our model decides which comparison to choose based on the Euclidian distance between the target and comparison isomerization images once the noise is added. The number of iterations to run the model is defined in calcParams.  The noise added each iteration will be different so that we get an accuracy rating. 
 
 ### Interpreting Data from the Simple Chooser Model
 
-'threshholdCalculation.m' will fit each data set generated by the simple chooser model to a Weilbull curve.  Additionally, it will also plot threshold against k-value for all four colors.  This graph is currently set to best fit to a polynomial function (can be linear).  The function takes in a boolean flag to decide whether or not to plot the fitted curves for each individual color/k-value data set fit.
+'ToolBox/Thresholds/thresholdCalculation.m' will fit each data set generated by the simple chooser model to a Weilbull curve.  Additionally, it will also plot threshold against k-value for all four colors.  This graph is currently set to best fit to a polynomial function (can be linear).  The function takes in a boolean flag to decide whether or not to plot the fitted curves for each individual color/k-value data set fit.
 
 [Data from model](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Data-from-the-First-Order-Model)
