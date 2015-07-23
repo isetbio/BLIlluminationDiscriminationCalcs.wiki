@@ -1,0 +1,1 @@
+This is an overview on how to set up figures for this wiki.
