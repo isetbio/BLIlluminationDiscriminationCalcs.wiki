@@ -5,5 +5,6 @@
 * Technical
   * [Overview](Technical Overview)
   * [First Order Model](Technical First Order Model)
+  * [Wiki Figures](Wiki Figures)
 * [Tutorial Listings](Tutorials)
 * [Validation Listings](ValidationResults)
