@@ -14,7 +14,7 @@ Key things in these folders are described below.
 #Function Descriptions
 
 ##scripts
-###/firstordermodel/runAllCalcFromQueue
+###runAllCalcFromQueue
 This function will load any calcParam files stored in the 'Queue' directory defined in 'Toolbox/Utilities/setPrefsForBLIlluminationDiscriminationCalcs.m'.  If no files exist, it will wait until calcParams are set.  Pressing any key while it is waiting will exit the program.
 
 ###/firstordermodel/runAllCalculations
