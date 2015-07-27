@@ -13,6 +13,6 @@ Each simulation should have a different calcID if the settings for the run are d
 ![](https://raw.githubusercontent.com/isetbio/BLIlluminationDiscriminationCalcs/master/wikiFigures/TechnicalImages/updateCacheFolderNames.png)
 
 ###Running Many Calculations At Once
-It is possible to run many sets of the calculations in one sitting with runAllCalcFromQueue.  Create a series of calcParam files using createCalcParams in toolbox/CalcParams.  Then run runAllCalcFromQueue.  This will parse all the calcParams created and run a simulation for each one.
+It is possible to run many sets of the calculations in one sitting with runAllCalcFromQueue.  Create a series of calcParam files using createCalcParams in toolbox/CalcParams.  Then run runAllCalcFromQueue.  This will parse all the calcParam files created and run a simulation for each one.
 
 ![](https://raw.githubusercontent.com/isetbio/BLIlluminationDiscriminationCalcs/master/wikiFigures/TechnicalImages/calcParams.png)
