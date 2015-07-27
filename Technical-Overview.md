@@ -17,6 +17,9 @@ Key things in these folders are described below.
 ###runAllCalcFromQueue
 This function will load any calcParam files stored in the 'Queue' directory defined in 'Toolbox/Utilities/setPrefsForBLIlluminationDiscriminationCalcs.m'.  If no files exist, it will wait until calcParams are set.  Pressing any key while it is waiting will exit the program.
 
+###MasterCalcParamList
+This is a script that will generate all the calcParam files used in the Brainard lab.
+
 ###/firstordermodel/runAllCalculations
 This function will run the entire model using the calcParams defined in the function itself.  Edit the fields appropriately to run the desired simulation.  
 
