@@ -7,18 +7,20 @@ The figures for the classifier tutorials section of this wiki were created by ru
 
 The tutorials produce .fig files, which are a form that Matlab understands.  We need to put these into .png format for the wiki.  To produce the .fig files, run the tutorials with the following parameters.
 
-Once you have the .fig files in place, run the file  generateClassifierTutorialWikiFigures.  This will pull the .fig files (percent correct and p value) from the respective tutorial data folders, MatlabSVM_Pos… etc. and store them as PNG files in this directory.
+Once you have the .fig files in place, run the file toolbox/Utilities/generateClassifierTutorialWikiFigures.  This will pull the .fig files (percent correct and p value) from the respective tutorial data folders, MatlabSVM_Pos… etc. and store them as PNG files in this directory.
 
 For more specific plots, put the desired .fig files in a folder.  Then run generateWikiFigures.m using the path to the folder as the input.  This function will convert all the .fig files to PNG as well as make a folder with the same name in the wikiFigures folder.
 
 In an emergency situation, it is possible to manually open the .fig in matlab and use FigureSave to save it as PNG file.  Store in the desired subdirectory in wikiFigures.
 
-The following folders in WikiFigures were created manually.
+The following folders in WikiFigures were created manually and contain the desired figures.
 * LopsidedHyperplane
 * ModelFigures
 * Psychophysics
 * Stratification of Poisson Data
 
-##Linking to images on GitHub
+###Linking to images on GitHub
 
-Once you have your PNG's, go onto the Github website.  On the code page, navigate to your PNG files.  When you open a PNG, on the top right of the image window, there should be a button called 'RAW'.  Click on this and use the URL to which it redirects you as the link for adding an image on a wiki page.
+The links should be in place on the wiki already, but if they vanish you can recreate them by hand.
+
+Once you have your PNG's, go onto the Github website that contains project.  On the code page, navigate to your PNG files, which should be within the wikiFigures folder.  When you open a PNG, on the top right of the image window, there should be a button called 'RAW'.  Click on this and use the URL on the wiki, as the link for adding an image on a wiki page.
