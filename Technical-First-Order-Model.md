@@ -3,7 +3,7 @@ To set up the project locally, first decide on a directory to put the image file
 
 ![](https://raw.githubusercontent.com/isetbio/BLIlluminationDiscriminationCalcs/master/wikiFigures/TechnicalImages/FolderStructure.png)
 
-There should be a /Data/ImageData folder.  Images for this calculation will go here.  Create a folder in ImageData called Neutral and put all the images in here, separating them into subfolders based on illumination color.  The target image should be in a folder called Standard.  When done, there should be five folders in Neutral: BlueIllumination, GreenIllumination, RedIllumination, YellowIllumination, and Standard.  The images in Standard should all be called TestImage#, with # being a numerical value starting at 0.  Once the image files are properly set up, the code will do the rest.
+There should be a /Data/ImageData folder.  Images for this calculation will go here.  Create a folder in ImageData called Neutral and put all the images in here, separating them into subfolders based on illumination color.  The target image should be in a folder called Standard.  When done, there should be five folders in Neutral: BlueIllumination, GreenIllumination, RedIllumination, YellowIllumination, and Standard.  The images in Standard should all be called TestImage#, with # being a numerical value starting at 0.  The images in the other folders should be numbered by illumination step.  Once the image files are properly set up, the code will do the rest.
 
 ![](https://raw.githubusercontent.com/isetbio/BLIlluminationDiscriminationCalcs/master/wikiFigures/TechnicalImages/FileNames.png)
 
