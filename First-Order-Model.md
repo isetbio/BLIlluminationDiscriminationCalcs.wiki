@@ -1,6 +1,6 @@
 ###Introduction
 
-We used ISETBIO to analyze how computational observer performance in the illumination discrimination task depends on the color direction of the illumination change.  We started with what we might call a first order calculation, considering the information available in the cone isomerization rates.
+We used ISETBIO to analyze how computational observer performance in the illumination discrimination task depends on the color direction of the illumination change.  We started with what we might call a first order calculation, considering the information available in the cone isomerization rates.  Our results were averaged over 15 different patches chosen randomly from the experimental image.  The only constraint was that the chosen patches should have no overlaps.
 
 The entire calculation process is handled in the 'runAllCalculations.m' file located in the project's firstordermodel/scripts folder.  This page describes the steps in the calculation.  These are
 
