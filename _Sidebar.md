@@ -5,6 +5,6 @@
 * Technical
   * [Overview](Technical Overview)
   * [First Order Model](Technical First Order Model)
-  * [Wiki Figures](Wiki Figures)
+  * [Classifier Wiki Figures](Wiki Figures for Classifier Tutorials)
 * [Tutorial Listings](Tutorials)
 * [Validation Listings](ValidationResults)
