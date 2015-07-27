@@ -12,7 +12,7 @@ The two classes to be discriminated are specified as noisy draws from the compar
 
 The distance-based classifier models an experiment where a draw from the comparison is provided, along with another draw from the comparison and a draw from the test.  The classifier tries to decide which of the latter two is from the comparison distribution and works in a memoryless fashion.  On each trial, the distance between the known (first) comparison and the other two stimuli is computed, and the classifier chooses the one that has the smallest distance.  It is correct if this is the second draw from the comparison.  We have only explored the Euclidean distance metric in any detail, although the code implements other metrics as well.
 
-The [ distanceBasedClassifierTutorial ](http://isetbio.github.io/BLIlluminationDiscriminationCalcs/tutorialdocs/classifiers/distanceBasedClassifierTutorial/distanceBasedClassifierTutorial.html) is published here.
+The [ distanceBasedClassifierTutorial ](http://isetbio.github.io/BLIlluminationDiscriminationCalcs/tutorialdocs/classifiers/distanceBasedClassifierTutorial/distanceBasedClassifierTutorial.html) is published here. The figures look a little funny in the published version, perhaps because we ran that with a reduced set of parameters to save time.
 
 For the Euclidian measure, across all three directions for the test
 vector (positive, negative, orthogonal) performance for iid Gaussian noise approached fifty percent as the noise factor k increased. In all three directions, the drop to 50% happened for k about 100 (p > 0.05) and this was true for all dimensions of the stimulus space studied (10 through 10000).
@@ -37,7 +37,7 @@ other.  This means that there is an increasing separation between draws from the
 
 The tutorial script uses Matlab's implementation of a support vector machine (SVM) to train and use a linear classifier.  Here we imagine that the psychophysical experiment is a classification experiment, where one stimulus from either the comparison or test distribution is presented on each trial and the subject indicates which.  The classifier is trained using a training data set with equal number of draws from comparison and test distributions and evaluated using a separate data set.  The same conditions as for the distance-based classifier are explored.
 
-The [ linearClassifierTutorial ](http://isetbio.github.io/BLIlluminationDiscriminationCalcs/tutorialdocs/classifiers/linearClassifierTutorial/linearClassifierTutorial.html) is published here.
+The [ linearClassifierTutorial ](http://isetbio.github.io/BLIlluminationDiscriminationCalcs/tutorialdocs/classifiers/linearClassifierTutorial/linearClassifierTutorial.html) is published here.  The figures look a little funny in the published version, perhaps because we ran that with a reduced set of parameters to save time.
 
 A feature of a linear classifier is that it will not be able to take advantage of a difference in noise variance the way the distance-based classifier can.  So we do expect performance for the linear classifiers to asymptote to 50% as the noise variance increases.
 
