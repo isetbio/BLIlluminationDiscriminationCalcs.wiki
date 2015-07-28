@@ -2,7 +2,7 @@
 
 We used ISETBIO to analyze how computational observer performance in the illumination discrimination task depends on the color direction of the illumination change.  We started with what we might call a first order calculation, considering the information available in the cone isomerization rates.  Our results were averaged over 15 different patches chosen randomly from the experimental image.  The only constraint was that the chosen patches should have no overlaps.
 
-The entire calculation process is handled in the 'runAllCalculations.m' file located in the project's firstordermodel/scripts folder.  This page describes the steps in the calculation.  These are
+The entire calculation process is handled in the 'runAllCalculations.m' file located in the project's FirstOrderModel/scripts folder.  This page describes the steps in the calculation.  These are
 
 * Convert stimulus RGB images to ISETBIO scenes.
 * Compute the optical (retinal) image from the scene.
@@ -16,7 +16,7 @@ See the technical section in the side bar menu for information on the implementa
 
 ###Converting RGB Images to Isetbio Scenes
 
-The first step is to convert the stimulus RGB images from the experiment into ISETBIO scenes.  The scene describes our image data in terms of photons.  This photon data will eventually be used to calculate isomerizations.  The data for the images are stored in the ImageData folder on the path defined by settings in function 'ToolBox/Utilities/setPrefsForBLIlluminationDiscriminationCalcs.m'.  They are separated by illumination color.  The reason we use a separate folder is that these files are pretty big and it is not a good idea to keep them inside a gitHub repository.  We are trying to develop tools that make it easy for us to share big files that go with code on github.  If you find yourself needing these files, email us.
+The first step is to convert the stimulus RGB images from the experiment into ISETBIO scenes.  The scene describes our image data in terms of photons.  This photon data will eventually be used to calculate isomerizations.  The data for the images are stored in the ImageData folder on the path defined by settings in function 'toolBox/Utilities/setPrefsForBLIlluminationDiscriminationCalcs.m'.  They are separated by illumination color.  The reason we use a separate folder is that these files are pretty big and it is not a good idea to keep them inside a gitHub repository.  We are trying to develop tools that make it easy for us to share big files that go with code on github.  If you find yourself needing these files, email us.
 
 The function 'toolBox/firstordermodel/convertRBGImagesToSceneFiles.m' will convert all images into scenes.  There is a forceCompute flag which will force the function to overwrite any existing files.  Destination folders are automatically generated if not found.  The scenes are generated through the ISETBIO function 'sceneFromFile.m'.  Refer to this function for more information.  The calcParam input defines some settings when running the conversion, such as the spectrum sampling vector.  This input contains parameters for the entire calculation, and many are not used in this function.  For an example, look in 'runAllCalculations.m'. 
 
