@@ -2,7 +2,7 @@
 
 We used ISETBIO to analyze how computational observer performance in the illumination discrimination task depends on the color direction of the illumination change.  We started with what we might call a first order calculation, considering the information available in the cone isomerization rates.  Our results were averaged over 15 different patches chosen randomly from the experimental image.  The only constraint was that the chosen patches should have no overlaps.
 
-The entire calculation process is handled in the 'runAllCalculations.m' file located in the project's scripts/FirstOrderModel folder.  This page describes the steps in the calculation.  These are
+The entire calculation process is handled in the 'runAllFirstOrderCalcs.m' file located in the project's scripts/FirstOrderModel folder.  This page describes the steps in the calculation.  These are
 
 * Convert stimulus RGB images to ISETBIO scenes.
 * Compute the optical (retinal) image from the scene.
@@ -18,7 +18,7 @@ See the technical section in the side bar menu for information on the implementa
 
 The first step is to convert the stimulus RGB images from the experiment into ISETBIO scenes.  The scene describes our image data in terms of photons.  This photon data will eventually be used to calculate isomerizations.  The data for the images are stored in the ImageData folder on the path defined by settings in function 'toolbox/Utilities/setPrefsForBLIlluminationDiscriminationCalcs.m'.  They are separated by illumination color.  The reason we use a separate folder is that these files are pretty big and it is not a good idea to keep them inside a gitHub repository.  We are trying to develop tools that make it easy for us to share big files that go with code on github.  If you find yourself needing these files, email us.
 
-The function 'toolbox/FirstOrderModel/convertRBGImagesToSceneFiles.m' will convert all images into scenes.    Destination folders are automatically generated if not found.  The scenes are generated through the ISETBIO function 'sceneFromFile.m'.  Refer to this function for more information.  The calcParam input defines some settings when running the conversion, such as the spectrum sampling vector.  This input contains parameters for the entire calculation, many of which are not used in this function.  For an example, look in 'runAllCalculations.m'. 
+The function 'toolbox/FirstOrderModel/convertRBGImagesToSceneFiles.m' will convert all images into scenes.    Destination folders are automatically generated if not found.  The scenes are generated through the ISETBIO function 'sceneFromFile.m'.  Refer to this function for more information.  The calcParam input defines some settings when running the conversion, such as the spectrum sampling vector.  This input contains parameters for the entire calculation, many of which are not used in this function.  For an example, look in 'runAllFirstOrderCalcs.m'. 
 
 At this step, we select a small portion of the stimulus image for further analysis, as using the whole image will crush our computers.  This is the reason we are sampling 15 patches from our image and averaging the results.
 
@@ -41,4 +41,4 @@ The model will add Poisson noise to simulate uneven photon arrival rates.  This 
 The fit psychometric functions are used to estimate a 70.9 percent discrimination threshold for each illuminant color direction and noise level, and a plot of thresholds versus the noise parameter can be made for all four colors.  These points are fit with a smooth curve, a low order polynomial.  Exactly what is plotted may be controlled by flags in the code. [A plot of the thresholds for all four directions can be found here](First Order Model Thresholds).
 
 ###First Order Model Fit to Psychophysical Data
-The first order model returns a good fit to the psychophysical data when the Kp noise factor is 3.2 and a Kg of 0.  This means that the Poisson noise has been scaled by a factor of 3.2.  The model was run using integer intervals for the noise factor, so the weighted average of the thresholds at 3 and 4 was used as the estimated threshold at 3.2.  [The fitted plot can be found here](First Order Model Fit to Psychophysical Data).
+The first order model returns a good fit to the psychophysical data when the Kp noise factor is 3.2 and a Kg of 0.  This means that the Poisson noise has been scaled by a factor of 3.2.  The model was run using integer intervals for the noise factor, so the weighted average of the thresholds at 3 and 4 was used as the estimated threshold at 3.2.  [The fitted plot can be found here](First Order Model Fit to Psychophysical Data).  The thresholds used for this fit were the averaged thresholds from the 15 patch samples.
