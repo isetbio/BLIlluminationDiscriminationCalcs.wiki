@@ -21,7 +21,7 @@ The following folders in WikiFigures were created manually.
 * LopsidedHyperplane
 * Stratification of Poisson Data
 
-###Linking to images on GitHub
+###Linking to Images on GitHub
 
 The links should be in place on the wiki already, but if they vanish you can recreate them by hand.
 
