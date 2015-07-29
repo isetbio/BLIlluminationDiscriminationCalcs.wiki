@@ -20,7 +20,7 @@ The first step is to convert the stimulus RGB images from the experiment into IS
 
 The function 'toolBox/FirstOrderModel/convertRBGImagesToSceneFiles.m' will convert all images into scenes.  There is a forceCompute flag which will force the function to overwrite any existing files.  Destination folders are automatically generated if not found.  The scenes are generated through the ISETBIO function 'sceneFromFile.m'.  Refer to this function for more information.  The calcParam input defines some settings when running the conversion, such as the spectrum sampling vector.  This input contains parameters for the entire calculation, and many are not used in this function.  For an example, look in 'runAllCalculations.m'. 
 
-At this step, we select a small portion of the stimulus image for further analysis, as using the whole image will crush our computers.  We are currently handling this a little bit by repeating the calculations with different small image patch samples and averaging results.
+At this step, we select a small portion of the stimulus image for further analysis, as using the whole image will crush our computers.  This is the reason we are sampling 15 patches from our image and averaging the results.
 
 ###Converting Scenes to Optical Images
 
