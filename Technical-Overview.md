@@ -20,8 +20,8 @@ This function will load any calcParam files stored in the 'Queue' directory defi
 ###MasterCalcParamList
 This is a script that will generate all the calcParam files currently used in the Brainard lab.
 
-###/FirstOrderModel/runAllCalculations
-This function will run the entire model using the calcParams defined in the function itself.  Edit the fields appropriately to run the desired simulation.  
+###/FirstOrderModel/runAllFirstOrderCalcs
+This function will run the entire model using the calcParams defined in the function itself.  Edit the fields appropriately to run the desired simulation.  Explanation of each field is included in the Matlab function.
 
 ##toolbox
 ###/CalcParams/createCalcParams
