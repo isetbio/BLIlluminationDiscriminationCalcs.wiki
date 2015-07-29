@@ -13,11 +13,11 @@ This must be run for each of the three perturbation directions which can be set 
 
 Once you have the .fig files in place, run the file toolbox/Utilities/generateClassifierTutorialWikiFigures.  This will pull the .fig files (percent correct and p value) from the respective tutorial data folders, MatlabSVM_Pos… etc. and store them as PNG files in subfolders in the wikiFigures directory.
 
-For more specific plots, put the desired .fig files in a folder.  Then run generateWikiFigures.m using the path to the folder as the input.  This function will convert all the .fig files to PNG as well as make a folder with the same name in the wikiFigures folder.
+For other plots, put the desired .fig files in a folder.  Then run generateWikiFigures.m using the path to the folder as the input.  This function will make a folder of the same name in wikiFigures containing PNG versions of the original plots.
 
-In an emergency situation, it is possible to manually open the .fig in matlab and use FigureSave to save it as PNG file.  Store in the desired subdirectory in wikiFigures.
+In an emergency situation, it is possible to manually open the .fig in matlab and use FigureSave to save it as a PNG file.  Then, store in the desired subdirectory in wikiFigures.
 
-The following folders in WikiFigures were created manually and contain the desired figures.
+The following folders in WikiFigures were created manually.
 * LopsidedHyperplane
 * ModelFigures
 * Psychophysics
