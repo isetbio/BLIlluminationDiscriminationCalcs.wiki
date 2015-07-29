@@ -1,9 +1,9 @@
 
-###Introduction
+##Introduction
 
 The figures for the classifier tutorials section of this wiki were created by running the tutorials with certain sets of parameters and then putting them into a directory for the wiki.  The instructions below will give you a fighting chance at recreating the figures.
 
-###Generating PNG files
+##Generating PNG files
 
 The tutorials produce .fig files, which are a form that Matlab understands.  We need to put these into .png format for the wiki.  To produce the .fig files, run the tutorials with the following parameters:
   * dimensionalities = [10 100 1000 10000];
@@ -21,7 +21,7 @@ The following folders in WikiFigures were created manually.
 * LopsidedHyperplane
 * Stratification of Poisson Data
 
-###Linking to Images on GitHub
+##Linking to Images on GitHub
 
 The links should be in place on the wiki already, but if they vanish you can recreate them by hand.
 
