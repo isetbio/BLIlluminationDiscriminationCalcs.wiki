@@ -11,7 +11,7 @@ The tutorials produce .fig files, which are a form that Matlab understands.  We 
 
 This must be run for each of the three perturbation directions which can be set using the variable 'testVectorDirection' in both tutorials.  Additionally, for the SVM tutorial, run once with 'trainPerNoiseLevel' set to true and once with it set to false.
 
-Once you have the .fig files in place, run the file toolbox/Utilities/generateClassifierTutorialWikiFigures.  This will pull the .fig files (percent correct and p value) from the respective tutorial data folders, MatlabSVM_Pos… etc. and store them as PNG files in this directory.
+Once you have the .fig files in place, run the file toolbox/Utilities/generateClassifierTutorialWikiFigures.  This will pull the .fig files (percent correct and p value) from the respective tutorial data folders, MatlabSVM_Pos… etc. and store them as PNG files in subfolders in the wikiFigures directory.
 
 For more specific plots, put the desired .fig files in a folder.  Then run generateWikiFigures.m using the path to the folder as the input.  This function will convert all the .fig files to PNG as well as make a folder with the same name in the wikiFigures folder.
 
