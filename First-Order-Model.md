@@ -2,7 +2,7 @@
 
 We used ISETBIO to analyze how computational observer performance in the illumination discrimination task depends on the color direction of the illumination change.  We started with what we might call a first order calculation, considering the information available in the cone isomerization rates.  Our results were averaged over 15 different patches chosen randomly from the experimental image.  The only constraint was that the chosen patches should have no overlaps.
 
-The entire calculation process is handled in the 'runAllFirstOrderCalcs.m' file located in the project's scripts/FirstOrderModel folder.  This page describes the steps in the calculation.  These are
+The entire calculation process is handled in the 'runAllFirstOrderCalcs' file located in the project's scripts/FirstOrderModel folder.  This page describes the steps in the calculation.  These are
 
 * Convert stimulus RGB images to ISETBIO scenes.
 * Compute the optical (retinal) image from the scene.
@@ -16,19 +16,19 @@ See the technical section in the side bar menu for information on the implementa
 
 ###Converting RGB Images to Isetbio Scenes
 
-The first step is to convert the stimulus RGB images from the experiment into ISETBIO scenes.  The scene describes our image data in terms of photons.  This photon data will eventually be used to calculate isomerizations.  The data for the images are stored in the ImageData folder on the path defined by settings in function 'toolbox/Utilities/setPrefsForBLIlluminationDiscriminationCalcs.m'.  They are separated by illumination color.  The reason we use a separate folder is that these files are pretty big and it is not a good idea to keep them inside a gitHub repository.  We are trying to develop tools that make it easy for us to share big files that go with code on github.  If you find yourself needing these files, email us.
+The first step is to convert the stimulus RGB images from the experiment into ISETBIO scenes.  The scene describes our image data in terms of photons.  This photon data will eventually be used to calculate isomerizations.  The data for the images are stored in the ImageData folder on the path defined by settings in function 'toolbox/Utilities/setPrefsForBLIlluminationDiscriminationCalcs'.  They are separated by illumination color.  The reason we use a separate folder is that these files are pretty big and it is not a good idea to keep them inside a gitHub repository.  We are trying to develop tools that make it easy for us to share big files that go with code on github.  If you find yourself needing these files, email us.
 
-The function 'toolbox/FirstOrderModel/convertRBGImagesToSceneFiles.m' will convert all images into scenes.    Destination folders are automatically generated if not found.  The scenes are generated through the ISETBIO function 'sceneFromFile.m'.  Refer to this function for more information.  The calcParam input defines some settings when running the conversion, such as the spectrum sampling vector.  This input contains parameters for the entire calculation, many of which are not used in this function.  For an example, look in 'runAllFirstOrderCalcs.m'. 
+The function 'toolbox/FirstOrderModel/convertRBGImagesToSceneFiles' will convert all images into scenes.    Destination folders are automatically generated if not found.  The scenes are generated through the ISETBIO function 'sceneFromFile'.  Refer to this function for more information.  The calcParam input defines some settings when running the conversion, such as the spectrum sampling vector.  This input contains parameters for the entire calculation, many of which are not used in this function.  For an example, look in 'runAllFirstOrderCalcs'. 
 
 At this step, we select a small portion of the stimulus image for further analysis, as using the whole image will crush our computers.  This is the reason we are sampling 15 patches from our image and averaging the results.
 
 ###Converting Scenes to Optical Images
 
-The next step is to convert the scenes into optical images.  These optical images will be converted to sensor images when running the model so that different types of sensors can be used at will.  The optical image setting used are the default 'human' setting in the ISETBIO function 'oiCreate.m'.  Scene data is stored in folders label by color in the SceneData folder on the same path.  Optical images generated will be cached and stored in a similar folder under the 'Data' parent directory.  The function 'toolbox/FirstOrderModel/convertScenesToOpticalimages.m' will load the corresponding scenes and convert them to optical images.
+The next step is to convert the scenes into optical images.  These optical images will be converted to sensor images when running the model so that different types of sensors can be used at will.  The optical image setting used are the default 'human' setting in the ISETBIO function 'oiCreate'.  Scene data is stored in folders label by color in the SceneData folder on the same path.  Optical images generated will be cached and stored in a similar folder under the 'Data' parent directory.  The function 'toolbox/FirstOrderModel/convertScenesToOpticalimages' will load the corresponding scenes and convert them to optical images.
 
 ###Generating Data Using the First Order Model  
 
-This part of the calculation is run entirely through 'toolbox/FirstOrderModel/sensorImageSimpleChooserModel.m'.  This function takes in calcParams to define the number of iterations to test the model per illumination level/k-value combination.  The calcParams also define properties of the sensor.  Additionally, it possible to only the model on only one color direction instead of all four by setting an optional input flag.
+This part of the calculation is run entirely through 'toolbox/FirstOrderModel/sensorImageSimpleChooserModel'.  This function takes in calcParams to define the number of iterations to test the model per illumination level/k-value combination.  The calcParams also define properties of the sensor.  Additionally, it possible to only the model on only one color direction instead of all four by setting an optional input flag.
 
 Our model will generate the ISETBIO sensor images using the cached optical images.  One target image and two comparisons will be generated.  As in the psychophysical experiment, one of the comparisons is the identical illumination as the target.  The rendering process used to generate the images does not guarantee exact pixel to pixel equivalence between images rendered.  That is, there is some rendering noise.  A good classifier can pick up on this noise, even though it is essentially not visible to people.  Therefore, to address this rendering noise, we choose our target and the identical comparison from a pool of the same scene rendered several times.
 
@@ -36,7 +36,7 @@ The model will add Poisson noise to simulate uneven photon arrival rates.  This 
 
 ### Interpreting Data from the First Order Model
 
-'toolbox/Thresholds/thresholdCalculation.m' will fit each data set generated by the first order model.  The data set consists of percent correct versus stimulus difference, and this simulated psychometric function is fit with a cumulative Weibull function.  Plots of these fits are generated and can be examined. [Psychometric fits can be found here](First Order Model Psychometric Functions).
+'toolbox/Thresholds/thresholdCalculation' will fit each data set generated by the first order model.  The data set consists of percent correct versus stimulus difference, and this simulated psychometric function is fit with a cumulative Weibull function.  Plots of these fits are generated and can be examined. [Psychometric fits can be found here](First Order Model Psychometric Functions).
 
 The fit psychometric functions are used to estimate a 70.9 percent discrimination threshold for each illuminant color direction and noise level, and a plot of thresholds versus the noise parameter can be made for all four colors.  These points are fit with a smooth curve, a low order polynomial.  Exactly what is plotted may be controlled by flags in the code. [A plot of the thresholds for all four directions can be found here](First Order Model Thresholds).
 
