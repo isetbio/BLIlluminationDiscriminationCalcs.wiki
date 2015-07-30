@@ -28,7 +28,7 @@ This function will run the entire model using the calcParams defined in the func
 This function generates calcParams structs and saves them to the 'Queue' directory.  This allows the user to create a set of different calculations and run them all using runAllCalcFromQueue.  Full documentation on the fields in a calcParam struct can be found in this function.
 
 ###/Thresholds/getMeanThresholdFromMultiSample
-This function will calculate the mean thresholds of a desired set of data.  Specify the calculation ID's in a cell of strings.  Note that the individual thresholds of the desired calculations must be pre-calculated.  This can be done through runAllFirstOrderCalcs.m and setting only the CALC_THRESH field to true.
+This function will calculate the mean thresholds of a desired set of data.  Specify the calculation ID's in a cell of strings.  Note that the individual thresholds of the desired calculations must be pre-calculated.  This can be done through runAllFirstOrderCalcs and setting only the CALC_THRESH field to true.
 
 ###/Thresholds/thresholdPlotter
 This function provides a text based user interface in the command window, allowing the user to plot desired plots of pre-calculated simulations as well as individual psychometric fits for specific illumination/noise level combinations.  **This is currently a work in progress.**
