@@ -1,5 +1,5 @@
 ##Introduction
-This page will provide an overview on how to set up the figures in this wiki related to the first order model.  The simulations needed to run can be accessed in 'scripts/MasterCalcParamList'.  Setting the variable 'CREATE_StaticPhoton_Neutral' to true will generate all the necessary calcParam files.  Then, run the function runAllCalcFromQueue to get the first order model data.  Run 'toolbox/Thresholds/getMeanThresholdFromMultiSample' to get the mean data which should then be named FirstOrderModelMeanData and placed in 'psychophysics/data'.
+This page will provide an overview on how to set up the figures in this wiki related to the first order model.  The simulations needed to run can be accessed in 'scripts/MasterCalcParamList'.  Setting the variable 'CREATE_StaticPhoton_Neutral' to true will generate all the necessary calcParam files.  Then, run the function runAllCalcFromQueue to get the first order model data.  Run 'toolbox/Thresholds/getMeanThresholdFromMultiSample' to get the mean data of all the simulations previously run which should then be named FirstOrderModelMeanData and placed in 'psychophysics/data'.
 
 ## Generating the PNG's
 
