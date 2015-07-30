@@ -19,10 +19,10 @@ In an emergency situation, it is possible to manually open the .fig in matlab an
 
 The following folders in WikiFigures were created manually.
 * LopsidedHyperplane
-  * Orthogonal Noise100Dim1000 for TPN and non-TPN
+  * Orthogonal Noise100Dim1000 for TPN and non TPN
 * Stratification of Poisson Data
-  * Negative Noise100000Dim10 Noise100000Dim10000 Noise1Dim10000 non-TPN
-  * Orthogonal Noise100000Dim10000 non-TPN
+  * Negative Noise100000Dim10 Noise100000Dim10000 Noise1Dim10000 non TPN
+  * Orthogonal Noise100000Dim10000 non TPN
 
 ##Linking to Images on GitHub
 
