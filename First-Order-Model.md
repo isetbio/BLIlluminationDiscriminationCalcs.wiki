@@ -28,7 +28,7 @@ The next step is to convert the scenes into ISETBIO optical images.  These optic
 
 ###Generating Data Using the First Order Model  
 
-This part of the calculation is run entirely through 'toolbox/FirstOrderModel/firstOrderModel'.  This function takes in calcParams to define the number of iterations to test the model per illumination level/k-value combination.  The calcParams also define properties of the sensor.  Additionally, it possible to only the model on only one color direction instead of all four by setting an optional input flag.
+This part of the calculation is run entirely through 'toolbox/FirstOrderModel/firstOrderModel'.  This function takes in calcParams to define the number of iterations to test the model per illumination level/k-value combination.  The calcParams also define properties of the sensor.  Additionally, it possible to only run the model on only one color direction instead of all four by setting an optional input flag.
 
 Our model will generate the ISETBIO sensor images using the cached optical images.  One target image and two comparisons will be generated.  As in the psychophysical experiment, one of the comparisons is the identical illumination as the target.  The rendering process used to generate the images does not guarantee exact pixel to pixel equivalence between images rendered.  That is, there is some rendering noise.  A good classifier can pick up on this noise, even though it is essentially not visible to people.  Therefore, to address this rendering noise, we choose our target and the identical comparison from a pool of the same scene rendered several times.
 
