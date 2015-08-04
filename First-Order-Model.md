@@ -1,6 +1,6 @@
 ###Introduction
 
-We used ISETBIO to analyze how computational observer performance in the illumination discrimination task depends on the color direction of the illumination change.  We started with what we might call a first order calculation, considering the information available in the cone isomerization rates.  Our results were averaged over 15 different patches chosen randomly from the experimental image.  The only constraint was that the chosen patches should have no overlaps.
+We used ISETBIO to analyze how computational observer performance in the illumination discrimination task depends on the color direction of the illumination change.  We started with what we might call a first order calculation, considering the information available in the cone isomerization rates but without worrying about fixational eye movements. To model the effect of saccades, we averaged results over 15 different patches chosen randomly from the experimental image.  The only constraint was that the chosen patches should have no overlaps.  The idea here is that discrimination will be dominated by cones in the central fovea and the these sample information from different image regions over time.
 
 The entire calculation process is handled in the 'runAllFirstOrderCalcs' file located in the project's scripts/FirstOrderModel folder.  This page describes the steps in the calculation.  These are
 
