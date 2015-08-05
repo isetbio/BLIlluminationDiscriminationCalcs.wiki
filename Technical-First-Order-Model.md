@@ -12,6 +12,10 @@ Create a folder in ImageData called Neutral and put all the images in here, sepa
 Here is what the various image directories contain:
 * Neutral: Data for the neutral scene used in the psychophysical experiment, left eye.  There are 7 independent renderings of the standard scene, and one of each other scene.
 * NeutralR: Data for the neutral scene, right eye.  We're not using these but we have them.  We have only 1 independent rendering of each of these scenes.
+* NM1: Data for the red-blue scene, left eye.  There are 7 independent renderings of the standard scene, and one of each other scene.
+* NM1R: Data for the red-blue scene, right eye.  We're not using these but we have them.  We have only 1 independent rendering of each of these scenes.
+* NM2: Data for the yellow-green scene, left eye.  There are 7 independent renderings of the standard scene, and one of each other scene.
+* NM2R: Data for the yellow-green scene, right eye.  We're not using these but we have them.  We have only 1 independent rendering of each of these scenes.
 
 ###Controlling parameters
 
