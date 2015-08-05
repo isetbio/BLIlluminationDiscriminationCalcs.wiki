@@ -1,5 +1,5 @@
 ###Setting Up the Directories and Images
-To set up the project locally, first decide on a directory to put the image files.  Edit the function 'setPrefsForBLIlluminationDiscriminationCalcs' in toolbox/Utilities so that the sharedRootDir variable points to this directory.  Then run this function followed by the function 'setUpDirectories', also in Utilities.  This will set up the necessary file structure for this project.
+To set up the project locally, first decide on a directory in which to put the image files.  Edit the function 'setPrefsForBLIlluminationDiscriminationCalcs' in toolbox/Utilities so that the sharedRootDir variable points to this directory.  Then run this function followed by the function 'setUpDirectories', also in Utilities.  This will set up the necessary file structure for this project.
 
 ![](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/raw/940c7be58fc1fe191387cf146ecbb3887afaee8a/wikiFigures/TechnicalImages/FolderStructure.png)
 
