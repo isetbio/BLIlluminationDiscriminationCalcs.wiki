@@ -13,9 +13,15 @@ Here is what the various image directories contain:
 * Neutral: Data for the neutral scene used in the psychophysical experiment, left eye.  There are 7 independent renderings of the standard scene, and one of each other scene.
 * NeutralR: Data for the neutral scene, right eye.  We're not using these but we have them.  We have only 1 independent rendering of each of these scenes.
 
+###Controlling parameters
+
+There are lots (and lots) of different parameter variants of the modeling that you might want to run.  So we need a way to keep track of what output corresponds to what parameters.  We do this by defining a string, calcID, and using this in switch statements in programs that set parameters.  Thus each set of parameters is named, and the model output files are stored under the corresponding name in a subfolder of the data path called SimpleChooserData (this name is lab jargon, sorry.  It would be a pain to change it now.)  The first order model calcID strings all start with 'StaticPhoton' (which is our lab jargon for the first order model).
+
+The main model runs are StaticPhoton, StaticPhoton_2, ... StaticPhoton_15 and represent the same basic calculation run on 15 different patches of the stimulus images.  The output of these is averaged as a way to simulate the effect of fixational eye movements.  Further down, the parameters used in the calculations and what they mean are described.
+
 ###Caching Scenes and Optical Images for the First Time
 
-It saves time to cache and compute the ISETBIO scenes and optical images, and also to crop the input image and reduce the wavelength sampling when we do so to make the calculations run faster.  We currently assume that the scenes and optical image data will be created using one fixed set of parameters, except for the specification of the cropping coordinates.  These are specified in 
+It saves time to cache and compute the ISETBIO scenes and optical images, and also to crop the input image and reduce the wavelength sampling when we do so to make the calculations run faster.  We currently assume that the scenes and optical image data will be created using one fixed set of parameters, except for the specification of the cropping coordinates.  These are specified using the same calcID string for each calculation.  A difference, however, is that we do not store separate vers 
 
 The cropRect is simply the area in the image to crop.  The cacheFolderList tells the program where to store the images.  The first folder represents where the RGB image files are located, in this case it would be in Neutral.  It only needs the folder name, not the full path (assuming the images are stored appropriately in ImageData).  The second folder name is the subdirectory in SceneData and OpticalImageData in which the ISETBIO files will be cached.  This will be created automatically if it does not exist.  Set these two fields appropriately, then run runAllFirstOrderCalcs.  Keep in mind that the scenes and optical images only need to be cached once, unless you desire to use a different part of the image.
 
