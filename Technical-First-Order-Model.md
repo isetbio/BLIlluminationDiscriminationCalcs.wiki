@@ -10,12 +10,15 @@ Create a folder in ImageData called Neutral and put all the images in here, sepa
 ![](https://raw.githubusercontent.com/isetbio/BLIlluminationDiscriminationCalcs/master/wikiFigures/TechnicalImages/FileNames.png)
 
 Here is what the various image directories contain:
-* Neutral: Data for the neutral scene used in the psychophysical experiment, left eye.  There are 7 independent renderings of the standard scene, and one of each other scene.
-* NeutralR: Data for the neutral scene, right eye.  We're not using these but we have them.  We have only 1 independent rendering of each of these scenes.
-* NM1: Data for the red-blue scene, left eye.  There are 7 independent renderings of the standard scene, and one of each other scene.
-* NM1R: Data for the red-blue scene, right eye.  We're not using these but we have them.  We have only 1 independent rendering of each of these scenes.
-* NM2: Data for the yellow-green scene, left eye.  There are 7 independent renderings of the standard scene, and one of each other scene.
-* NM2R: Data for the yellow-green scene, right eye.  We're not using these but we have them.  We have only 1 independent rendering of each of these scenes.
+
+* These folders contain 7 independent renderings of the standard scene and 1 of each other scene.  These are the images used for the calculations done in this project.
+  * Neutral: Data for the neutral scene used in the psychophysical experiment, left eye.  
+  * NM1: Data for the red-blue scene, left eye.  
+  * NM2: Data for the yellow-green scene, left eye.  
+* These folders contain only 1 copy of each scene.  We are currently not using these images.
+  * NeutralR: Data for the neutral scene, right eye.  
+  * NM1R: Data for the red-blue scene, right eye.  
+  * NM2R: Data for the yellow-green scene, right eye.  
 
 ###Controlling parameters
 
