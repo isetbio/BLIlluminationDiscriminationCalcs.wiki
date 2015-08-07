@@ -1,3 +1,10 @@
-The black line represents the model data.  The colored points and error bars are from the psychophysical experiment.
+The black line and error bars represents the model data.  The colored points and error bars are from the psychophysical experiment.
 
-![](https://raw.githubusercontent.com/isetbio/BLIlluminationDiscriminationCalcs/master/wikiFigures/Psychophysics/AverageThresholdsWithModelData.png)
+##Neutral Background
+![](https://raw.githubusercontent.com/isetbio/BLIlluminationDiscriminationCalcs/master/wikiFigures/Psychophysics/AvgThresholdsWithModelNeutral.png)
+
+##Reddish-Blue Background
+![](https://raw.githubusercontent.com/isetbio/BLIlluminationDiscriminationCalcs/master/wikiFigures/Psychophysics/AvgThresholdsWithModelNM1.png)
+
+##Yellowish-Green Background
+![](https://raw.githubusercontent.com/isetbio/BLIlluminationDiscriminationCalcs/master/wikiFigures/Psychophysics/AvgThresholdsWithModelNM2.png)
