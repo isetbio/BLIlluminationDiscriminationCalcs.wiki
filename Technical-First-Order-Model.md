@@ -22,7 +22,7 @@ Here is what the various image directories contain:
 
 ###Controlling parameters
 
-There are lots (and lots) of different parameter variants of the modeling that you might want to run.  So we need a way to keep track of what output corresponds to what parameters.  We do this by defining a string, calcID, and using this in switch statements in programs that set parameters.  Thus each set of parameters is named, and the model output files are stored under the corresponding name in a subfolder of the data path called SimpleChooserData (this name is lab jargon, sorry.  It would be a pain to change it now.)  The first order model calcID strings all start with 'StaticPhoton' (which is our lab jargon for the first order model).
+There are lots (and lots) of different parameter variants of the modeling that you might want to run.  So we need a way to keep track of what output corresponds to what parameters.  We do this by defining a string, calcID, and using this in switch statements in programs that set parameters.  Thus each set of parameters is named, and the model output files are stored under the corresponding name in a subfolder of the data path called SimpleChooserData (this name is lab jargon, sorry.  It would be a pain to change it now.)  The first order model calcID strings all start with 'StaticPhoton' (which is our lab jargon for the first order model).  The calcID can be set in createCalcParams or runAllFirstOrderCalcs. 
 
 The main model runs are StaticPhoton, StaticPhoton_2, ... StaticPhoton_15 and represent the same basic calculation run on 15 different patches of the neutral stimulus images.  The output of these is averaged as a way to simulate the effect of fixational eye movements.  Similarly, StaticPhoton_NM1, StaticPhoton_NM1_2, … StaticPhoton_NM1_15 are the set of calculations for the NM1 stimulus images.  The same applies to StaticPhoton_NM2.  Many of the parameters are set in createCalcParams or runAllFirstOrderCalcs and are described there.  The ones that must be set in other functions are described below.
 
@@ -34,8 +34,6 @@ The cropRect is simply the area in the image to crop.  The first two values are 
 
 ![](https://raw.githubusercontent.com/isetbio/BLIlluminationDiscriminationCalcs/master/wikiFigures/TechnicalImages/updateCacheFolderNames.png)
 
-
-Each simulation should have a different calcID if the settings for the run are different.  This calcID is simply a string for differentiating between different run conditions.  The calcID name is set arbitrarily in runAllFirstOrderCalcs, but each time a new one is used, updateCacheFolderList and updateCropRect must be edited so that they recognize the calcID.  
 
 ###Running Many Calculations At Once
 It is possible to run many sets of the calculations in one sitting with runAllCalcFromQueue.  Create a series of calcParam files using createCalcParams in toolbox/CalcParams.  Then run runAllCalcFromQueue.  This will parse all the calcParam files created and run a simulation for each one.
