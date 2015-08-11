@@ -11,4 +11,6 @@ _This section contains validation script(s) for different types of noise._
 
 ####  SPDSubsampling 
 _This section contains validation script(s) for subsampling the display SPD._ 
+
+***Note: Script 'v_SPDSubsampling' was updated separately on 11-Aug-2015 14:23:17 by xiaomao (host name: igert02.psych.upenn.edu).***
 * [ v_SPDSubsampling ]( http://isetbio.github.io/BLIlluminationDiscriminationCalcs/validationdocs/SPDSubsampling/v_SPDSubsampling/v_SPDSubsampling.html) -  This function will validate the effects of subsampling the SPD's of the 
