@@ -1,6 +1,6 @@
 ###Introduction
 
-We used ISETBIO to analyze how computational observer performance in the illumination discrimination task depends on the color direction of the illumination change.  We started with what we might call a first order calculation, considering the information available in the cone isomerization rates but without worrying about fixational eye movements. To model the effect of saccades, we averaged results over 15 different patches chosen randomly from the experimental image.  The only constraint was that the chosen patches should have no overlaps.  The idea here is that discrimination will be dominated by cones in the central fovea and the these sample information from different image regions over time.
+We used ISETBIO to analyze how computational observer performance in the illumination discrimination task depends on the color direction of the illumination change.  We started with what we might call a first order calculation, considering the information available in the cone isomerization rates but without worrying about fixational eye movements. To model the effect of saccades, we averaged results over 30 different patches chosen randomly from the experimental image.  The only constraint was that the chosen patches should have no overlaps.  The idea here is that discrimination will be dominated by cones in the central fovea and the these sample information from different image regions over time.
 
 The entire calculation process is handled in the 'runAllFirstOrderCalcs' file located in the project's scripts/FirstOrderModel folder.  This page describes the steps in the calculation.  These are
 
@@ -20,7 +20,7 @@ The first step is to convert the stimulus RGB images from the experiment into IS
 
 The function 'toolbox/ImageCaching/convertRBGImagesToSceneFiles' will convert all images into ISETBIO scenes.     Scene data is stored in folders labelled by color in the SceneData folder on the same 'Data' path as the input images. Destination folders are automatically generated if not found.  The scenes are generated through the ISETBIO function 'sceneFromFile'.  Refer to this function for more information.  The calcParam input defines some settings when running the conversion, such as the wavelength sampling.  This input contains parameters for the entire calculation, many of which are not used in this function.  For an example, look in 'runAllFirstOrderCalcs'. 
 
-At this step, we select a small portion of the stimulus image for further analysis, as using the whole image will crush our computers.  This is the reason we are sampling 15 patches from our image and averaging the results.
+At this step, we select a small portion of the stimulus image for further analysis, as using the whole image will crush our computers.  This is the reason we are sampling 30 patches from our image and averaging the results.
 
 ###Converting Scenes to Optical Images
 
@@ -49,8 +49,8 @@ The model simulates each trial type a number of times, as specified in calcParam
 The fit psychometric functions are used to estimate a 70.9 percent discrimination threshold for each illuminant color direction and noise level, and a plot of thresholds versus the noise parameter can be made for all four illuminant directions.  These points are fit with a smooth curve, a low order polynomial.  Exactly what is plotted may be controlled by flags in the code. [A plot of the thresholds for all four directions can be found here](First Order Model Thresholds).
 
 ###First Order Model Fit to Psychophysical Data
-The first order model returns a good fit to the psychophysical data for the Neutral backgound when the Kp noise factor is 3.2 and a Kg of 0.  This means that the Poisson noise has been scaled by a factor of 3.2.  The model was run using integer intervals for the noise factor, so the weighted average of the thresholds at 3 and 4 was used as the estimated threshold at 3.2.  This value was chosen by eye. [The plot with fit can be found here](First Order Model Fit to Psychophysical Data).  The thresholds used for this fit were the averaged thresholds from the 15 patch samples.
+The first order model returns a good fit to the psychophysical data for the Neutral backgound when the Kp noise factor is 3.5 and a Kg of 0.  This means that the Poisson noise has been scaled by a factor of 3.5.  The model was run using integer intervals for the noise factor, so the weighted average of the thresholds at 3 and 4 was used as the estimated threshold at 3.5.  This value was chosen by eye. [The plot with fit can be found here](First Order Model Fit to Psychophysical Data).  The thresholds used for this fit were the averaged thresholds from the 30 patch samples.
 
-The plot link also shows the fit to data from the other two backgrounds for the same value of Kp.  The trends are right, but the overall level and scale of the effects isn't quite right.  Probably a Kp of more like 3.5 would give the best overall fit.
+The plot link also shows the fit to data from the other two backgrounds for the same value of Kp.  The trends are right, but the overall level and scale of the effects isn't quite right.  
 
 It is an interesting question, which we will address with the second order model, as to whether incorporating a model of cone adaptation in the conversion between isomerizations and photocurrent would account for some of these differences.
