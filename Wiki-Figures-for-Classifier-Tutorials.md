@@ -6,8 +6,10 @@ The figures for the classifier tutorials section of this wiki were created by ru
 ##Generating PNG files
 
 The tutorials produce .fig files, which are a form that Matlab understands.  We need to put these into .png format for the wiki.  To produce the .fig files, run the tutorials with the following parameters:
-  * dimensionalities = [10 100 1000 10000];
-  * noiseFactorKs = [1 10 100 1000 10000 100000];
+  * dimensionalities = [10 100 1000 10000]
+  * noiseFactorKs = [1 10 100 1000 10000 100000]
+  * nSimulatedTrials = 1000
+  * nSimulations = 10
 
 This must be run for each of the three perturbation directions which can be set using the variable 'testVectorDirection' in both tutorials.  Additionally, for the SVM tutorial, run once with 'trainPerNoiseLevel' set to true and once with it set to false.
 
