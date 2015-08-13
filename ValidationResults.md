@@ -22,4 +22,6 @@ _This section contains validation script(s) for subsampling the display SPD._
 
 ####  FirstOrderModel 
 _This section contains validation script(s) for different aspects of the model._ 
+
+***Note: Script 'v_FirstOrderModel' was updated separately on 13-Aug-2015 10:47:48 by xiaomao (host name: igert02.psych.upenn.edu).***
 * [ v_FirstOrderModel ]( http://isetbio.github.io/BLIlluminationDiscriminationCalcs/validationdocs/FirstOrderModel/v_FirstOrderModel/v_FirstOrderModel.html) -  Script to run through all the calculations once for the first order model. 
