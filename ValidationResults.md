@@ -48,6 +48,8 @@ _This section contains validation script(s) for subsampling the display SPD._
 ***Note: Script 'v_PixelNoise' was updated separately on 14-Aug-2015 13:35:07 by xiaomao (host name: igert02.psych.upenn.edu).***
 
 ***Note: Script 'v_PixelNoise' was updated separately on 01-Apr-2016 16:53:50 by dhb (host name: eagleray.psych.upenn.edu).***
+
+***Note: Script 'v_PixelNoise' was updated separately on 28-Mar-2017 20:06:10 by xiaomaoding (host name: seal.psych.upenn.edu).***
 * [ v_PixelNoise ]( http://isetbio.github.io/BLIlluminationDiscriminationCalcs/validationdocs/NoiseFunctions/v_PixelNoise/v_PixelNoise.html) -   Validate that the pixel noise across different renderings is roughly equal. 
 
 ####  FirstOrderModel 
