@@ -9,6 +9,8 @@ _This section contains validation script(s) for eye movements._
 ***Note: Script 'v_EMIsomerizations' was updated separately on 14-Aug-2015 13:33:52 by xiaomao (host name: igert02.psych.upenn.edu).***
 
 ***Note: Script 'v_EMIsomerizations' was updated separately on 28-Mar-2017 19:57:46 by xiaomaoding (host name: seal.psych.upenn.edu).***
+
+***Note: Script 'v_EMIsomerizations' was updated separately on 28-Mar-2017 20:01:57 by xiaomaoding (host name: seal.psych.upenn.edu).***
 * [ v_EMIsomerizations ]( http://isetbio.github.io/BLIlluminationDiscriminationCalcs/validationdocs/EyeMovements/v_EMIsomerizations/v_EMIsomerizations.html) -  Validate that the photoisomerizations for a static sensor is the same as a sensor with EM when the integration time is equivalent. 
 
 ####  NoiseFunctions 
