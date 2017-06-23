@@ -1,11 +1,11 @@
-* [Home](Home)
-  * [Classification Tutorials](Classification Tutorials)
-  * [Psychophysical Experiment](Psychophysical Experiment)
-  * [First Order Model](First Order Model)
+* [[Home|Home]]
+  * [[Classification Tutorials|Classification Tutorials]]
+  * [[Psychophysical Experiment|Psychophysical Experiment]]
+  * [[First Order Model|First Order Model]]
 * Technical
-  * [Overview](Technical Overview)
-  * [First Order Model](Technical First Order Model)
-  * [Classifier Wiki Figures](Wiki Figures for Classifier Tutorials)
-  * [First Order Model Wiki Figures](Wiki Figures for First Order Model)
-* [Tutorial Listings](Tutorials)
-* [Validation Listings](ValidationResults)
+  * [[Overview|Technical Overview]]
+  * [[First Order Model|Technical First Order Model]]
+  * [[Classifier Wiki Figures|Wiki Figures for Classifier Tutorials]]
+  * [[First Order Model Wiki Figures|Wiki Figures for First Order Model]]
+* [[Tutorial Listings|Tutorials]]
+* [[Validation Listings|ValidationResults]]
