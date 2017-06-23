@@ -1,4 +1,4 @@
-###Introduction
+### Introduction
 
 To help our understanding of how certain methods of classification behave, and in particular how they behave for spaces with high dimension, we created two scripts, linearClassifierTutorial and distanceBasedClassifierTutorial, that investigate such behaviors. 
 
@@ -8,7 +8,7 @@ In both scripts, two stimulus classes are defined.  We start with the comparison
 
 The two classes to be discriminated are specified as noisy draws from the comparison and test distributions.  Noise can be iid Gaussian, Poisson or the Gaussian approximation to the Poisson (Gaussian with standard deviation in each dimension set to the mean in that dimension).  In addition, we have a parameter that scales the size of the noise.  Setting the noise scaling parameter (k) to k=1 makes the standard deviation of the noise roughly equal to the distance between the mean of the comparison and test vectors.  The tutorial scripts themselves provide more detail, and may be of interest to those learning about machine classification particularly as applied to modeling human performance.
 
-###Distance-Based Classifier
+### Distance-Based Classifier
 
 The distance-based classifier models an experiment where a draw from the comparison is provided, along with another draw from the comparison and a draw from the test.  The classifier tries to decide which of the latter two is from the comparison distribution and works in a memoryless fashion.  On each trial, the distance between the known (first) comparison and the other two stimuli is computed, and the classifier chooses the one that has the smallest distance.  It is correct if this is the second draw from the comparison.  We have only explored the Euclidean distance metric in any detail, although the code implements other metrics as well.
 
@@ -33,7 +33,7 @@ also scaled accordingly.  Therefore, when the Poisson noise is multiplied by the
 noise factor k, one of the noise distributions must grows faster in variance than the
 other.  This means that there is an increasing separation between draws from the two categories with increasing noise factor, because the more extreme draws tend to belong to one class.  The distance based classifier can take advantage of this information, but in one case (the negative excursion) it gets the sign of the classification backwards.
 
-###Linear Classifier
+### Linear Classifier
 
 The tutorial script uses Matlab's implementation of a support vector machine (SVM) to train and use a linear classifier.  Here we imagine that the psychophysical experiment is a classification experiment, where one stimulus from either the comparison or test distribution is presented on each trial and the subject indicates which.  The classifier is trained using a training data set with equal number of draws from comparison and test distributions and evaluated using a separate data set.  The same conditions as for the distance-based classifier are explored.
 
@@ -53,7 +53,7 @@ A second observation is that the non-TpN classifier shows a pattern of increasin
 
 [Performance figures for SVM linear classifier, trained per Noise Level (TpN)](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Figures-for-SVM-Trained-per-Noise-Level).  These figures show percent correct versus noise level when the SVM is trained separately at each noise level.
 
-####Linear classifiers in a bit more detail
+#### Linear classifiers in a bit more detail
 
 We looked in a little more detail at how the linear classifiers are working, by examining the classification boundaries found by the SVM.
 
@@ -65,7 +65,7 @@ Another effect we observed with high dimensionality is the 'stratification' of P
 
 The entire set of figures similar to the ones above are available as pdf's in the HyperplaneFigs folders in each of the SVM output directories in the tutorial source code folder.
 
-###Discussion
+### Discussion
 
 These tutorials have us feeling that we understand fairly well how the classifiers are working.  The tutorials will let us explore in the future questions such as how does SVM training vary with size of the training set.
 
