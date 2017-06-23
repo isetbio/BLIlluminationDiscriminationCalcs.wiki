@@ -1,4 +1,4 @@
-#Introduction
+# Introduction
 This page serves a technical overview of the project.  The main functions that the user should be interacting with will be introduced here, together with information about how things are organized within the overall project.
 
 The project has the following folders
@@ -11,27 +11,27 @@ The project has the following folders
 
 Key things in these folders are described below.
 
-#Function Descriptions
+# Function Descriptions
 
-##scripts
-###runAllCalcFromQueue
+## scripts
+### runAllCalcFromQueue
 This function will load any calcParam files stored in the 'Queue' directory defined in 'toolbox/Utilities/setPrefsForBLIlluminationDiscriminationCalcs'.  If no files exist, it will wait until calcParams are set.  Pressing any key while it is waiting will exit the program.
 
-###MasterCalcParamList
+### MasterCalcParamList
 This is a script that will generate all the calcParam files currently used in the Brainard lab.
 
-###/FirstOrderModel/runAllFirstOrderCalcs
+### /FirstOrderModel/runAllFirstOrderCalcs
 This function will run the entire model using the calcParams defined in the function itself.  Edit the fields appropriately to run the desired simulation.  Explanation of each field is included in the Matlab function.
 
-##toolbox
-###/CalcParams/createCalcParams
+## toolbox
+### /CalcParams/createCalcParams
 This function generates calcParams structs and saves them to the 'Queue' directory.  This allows the user to create a set of different calculations and run them all using runAllCalcFromQueue.  Full documentation on the fields in a calcParam struct can be found in this function.
 
-###/Thresholds/getMeanThresholdFromMultiSample
+### /Thresholds/getMeanThresholdFromMultiSample
 This function will calculate the mean thresholds of a desired set of data.  Specify the calculation ID's in a cell of strings.  Note that the individual thresholds of the desired calculations must be pre-calculated.  This can be done through runAllFirstOrderCalcs and setting only the CALC_THRESH field to true.
 
-###/Thresholds/thresholdPlotter
+### /Thresholds/thresholdPlotter
 This function provides a text based user interface in the command window, allowing the user to plot desired plots of pre-calculated simulations as well as individual psychometric fits for specific illumination/noise level combinations.  **This is currently a work in progress.**
 
-###/Utilities/setPrefsForBLIlluminationDiscriminationCalcs
+### /Utilities/setPrefsForBLIlluminationDiscriminationCalcs
 Edit this file to change where the local cache data should be saved.
