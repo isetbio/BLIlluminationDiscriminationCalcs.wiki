@@ -1,4 +1,4 @@
-###Introduction
+### Introduction
 
 We used ISETBIO to analyze how computational observer performance in the illumination discrimination task depends on the color direction of the illumination change.  We started with what we might call a first order calculation, considering the information available in the cone isomerization rates but without worrying about fixational eye movements. To model the effect of saccades, we averaged results over 30 different patches chosen randomly from the experimental image.  The only constraint was that the chosen patches should have no overlaps.  The idea here is that discrimination will be dominated by cones in the central fovea and the these sample information from different image regions over time.
 
@@ -14,7 +14,7 @@ Because human performance at the light levels we are working at is not limited b
 
 See the technical section in the side bar menu for information on the implementation, how to run stuff, etc.
 
-###Converting RGB Images to Isetbio Scenes
+### Converting RGB Images to Isetbio Scenes
 
 The first step is to convert the stimulus RGB images from the experiment into ISETBIO scenes.  The scene describes our image data as spectral radiance in quantal units.  This quantal data will eventually be used to calculate isomerizations. The data for the images are stored in the ImageData folder on the 'Data' path defined by settings in function 'toolbox/Utilities/setPrefsForBLIlluminationDiscriminationCalcs'.  They are separated by illumination color.  The reason we use a separate folder is that these files are pretty big and it is not a good idea to keep them inside a gitHub repository.  We are trying to develop tools that make it easy for us to share big files that go with code on github.  If you find yourself needing these files, email [David Brainard](brainard@psych.upenn.edu).
 
@@ -22,7 +22,7 @@ The function 'toolbox/ImageCaching/convertRBGImagesToSceneFiles' will convert al
 
 At this step, we select a small portion of the stimulus image for further analysis, as using the whole image will crush our computers.  This is the reason we are sampling 30 patches from our image and averaging the results.
 
-###Converting Scenes to Optical Images
+### Converting Scenes to Optical Images
 
 The next step is to convert the scenes into ISETBIO optical images.  These optical images describe the spectral irradiance arriving at the retina.  They will be converted to sensor images when running the model so that different types of sensor specifications may be used.  The optical image settings used are the default 'human' settings in the ISETBIO function 'oiCreate'.  Optical images generated will be cached and in the OpticalImageData folder on the 'Data' path.  The function 'toolbox/ImageCaching/convertScenesToOpticalimages' will load the corresponding scenes and convert them to optical images.
 
