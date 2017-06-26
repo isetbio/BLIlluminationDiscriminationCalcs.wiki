@@ -16,24 +16,13 @@ Key things in these folders are described below.
 # Function Descriptions
 
 ## scripts
-### runAllCalcFromQueue
-This function will load any calcParam files stored in the 'Queue' directory defined in 'toolbox/Utilities/setPrefsForBLIlluminationDiscriminationCalcs'.  If no files exist, it will wait until calcParams are set.  Pressing any key while it is waiting will exit the program.
+### runAllFirstOrderCalcs
+This function runs the computational observer model computations for a single set of parameters. Its sister function `runAllFirstOrderCalcsParallel` is meant to be used for large sets of images which would otherwise share the same calculation parameters. A key difference between the two functions is that `runAllFirstOrderCalcs` allows for different `calcIDStr` variables while `runAllFirstOrderCalcsParallel` does not. Instead, it looks for a series of folders in the optical image directory with a shared root label, e.g. imagefolder1, imagefolder2, etc. and loads the optical images accordingly. See these two functions for more detailed information.
 
-### MasterCalcParamList
-This is a script that will generate all the calcParam files currently used in the Brainard lab.
-
-### /FirstOrderModel/runAllFirstOrderCalcs
-This function will run the entire model using the calcParams defined in the function itself.  Edit the fields appropriately to run the desired simulation.  Explanation of each field is included in the Matlab function.
+### UniformMeanModelFit / WeightedMeanModelFit
+These two functions perform the same purpose: fitting the model data to the experimental data. As their naming scheme suggests, one uses the naive aggregation over all the patches in a scene while the other uses only those that subjects fixated at during the experiment. 
 
 ## toolbox
-### /CalcParams/createCalcParams
-This function generates calcParams structs and saves them to the 'Queue' directory.  This allows the user to create a set of different calculations and run them all using runAllCalcFromQueue.  Full documentation on the fields in a calcParam struct can be found in this function.
+### getTresholdsForMeanPerformance
 
-### /Thresholds/getMeanThresholdFromMultiSample
-This function will calculate the mean thresholds of a desired set of data.  Specify the calculation ID's in a cell of strings.  Note that the individual thresholds of the desired calculations must be pre-calculated.  This can be done through runAllFirstOrderCalcs and setting only the CALC_THRESH field to true.
-
-### /Thresholds/thresholdPlotter
-This function provides a text based user interface in the command window, allowing the user to plot desired plots of pre-calculated simulations as well as individual psychometric fits for specific illumination/noise level combinations.  **This is currently a work in progress.**
-
-### /Utilities/setPrefsForBLIlluminationDiscriminationCalcs
-Edit this file to change where the local cache data should be saved.
+### browseSingleThresholds
