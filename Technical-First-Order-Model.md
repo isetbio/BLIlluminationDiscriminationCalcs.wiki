@@ -32,6 +32,12 @@ ImageData
 ### File naming conventions
 There are some constraints placed on the file naming scheme for the stimulus images and other data files down the processing pipeline for both coding convenience and to guard as a failsafe in case files are misplaced.
 
+Within each of the five subdirectories (e.g. `BlueIllumination') of a set of images, the file names must be in alphanumerical order (image1, image2, etc.). Furthermore, each image must be stored as a Matlab .mat file. If the image is not the only variable contained in the .mat file, then the image variable name must end in 'RGB'.
+
+In the case that you have access to either the ISETBIO scene or optical image files, there is a slight changed to the file naming requirements. The files must still be in alphanumerical order, but now there is the additional requirement that the files end in 'Scene.mat' or 'OpticalImage.mat', respectively. Furthermore, the processing code will not accept any .mat file that contains additional variables beyond the scene or optical image struct.
+
+If you are starting with just the RGB images, then the naming schema will be automatically taken care of by the code. Note that any scene generated from an image in this project will have the same filename with the addition of 'Scene.mat', and any optical image generated from a scene file in this project will have 'OpticalImage.mat' instead of 'Scene.mat' at the end.
+
 ## OLD
 ###Setting Up the Directories and Images
 To set up the project locally, first decide on a directory in which to put the image files.  Edit the function 'setPrefsForBLIlluminationDiscriminationCalcs' in toolbox/Utilities so that the sharedRootDir variable points to this directory.  Then run this function followed by the function 'setUpDirectories', also in Utilities.  This will set up the necessary file structure for this project.
