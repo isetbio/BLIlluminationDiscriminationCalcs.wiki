@@ -14,7 +14,7 @@ root
       |- ImageData
       |- SceneData
 ```
-**Note** that `root` here refers to the designated directory for data.
+**Note:** `root` here refers to the designated directory for data.
 
 Within the folders `ImageData`, `SceneData`, and `OpticalImageData` lie sets of images used for the calculation cached at various points of the processing pipeline. Each complete set of images must reside in a subdirectory for each of the folders mentioned. The structure is as follows:
 
@@ -27,7 +27,7 @@ ImageData
     |- Standard
     |- YellowIllumination
 ```
-**Note** that the `ImageSet` directory can be a name of your choosing and is only serving as an example here.
+**Note:** the `ImageSet` directory can be a name of your choosing and is only serving as an example here.
 
 ### File naming conventions
 There are some constraints placed on the file naming scheme for the stimulus images and other data files down the processing pipeline for both coding convenience and to guard as a failsafe in case files are misplaced.
