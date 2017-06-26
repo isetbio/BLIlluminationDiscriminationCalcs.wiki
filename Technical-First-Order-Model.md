@@ -1,3 +1,38 @@
+## WIP
+### Directory Structure
+Running the `setUpDirectories` function should have created new subdirectories in whatever folder you have designated to be shared root for the data storage for this project (see [[Installation Guide|Installation Guide]] if you have not done so). In case anything ever breaks and re-running the function does not fix it, below is the expected directory structure:
+
+```
+root
+  |- IBIO_analysis
+    |- BLIlluminationDiscriminationCalcs
+      |- OpticalImageData
+      |- SimpleChooserData
+  |- IBIO_data
+    |- BLIlluminationDiscriminationCalcs
+      |- CalData
+      |- ImageData
+      |- SceneData
+```
+**Note** that `root` here refers to the designated directory for data.
+
+Within the folders `ImageData`, `SceneData`, and `OpticalImageData` lie sets of images used for the calculation cached at various points of the processing pipeline. Each complete set of images must reside in a subdirectory for each of the folders mentioned. The structure is as follows:
+
+```
+ImageData
+  |- ImageSet
+    |- BlueIllumination
+    |- GreenIllumination
+    |- RedIllumination
+    |- Standard
+    |- YellowIllumination
+```
+**Note** that the `ImageSet` directory can be a name of your choosing and is only serving as an example here.
+
+### File naming conventions
+There are some constraints placed on the file naming scheme for the stimulus images and other data files down the processing pipeline for both coding convenience and to guard as a failsafe in case files are misplaced.
+
+## OLD
 ###Setting Up the Directories and Images
 To set up the project locally, first decide on a directory in which to put the image files.  Edit the function 'setPrefsForBLIlluminationDiscriminationCalcs' in toolbox/Utilities so that the sharedRootDir variable points to this directory.  Then run this function followed by the function 'setUpDirectories', also in Utilities.  This will set up the necessary file structure for this project.
 
