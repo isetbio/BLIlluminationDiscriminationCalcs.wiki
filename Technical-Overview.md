@@ -8,6 +8,8 @@ The project has the following folders
 * [toolbox](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Technical-Overview#toolbox) - Toolbox containing subfunctions used in other routines.
 * wikiFigures - Figures for the wiki get moved in here for easy access.
 * psychophysics - Publications and data related to the psychophysical experiment we are modeling.
+* configuration - Files and templates for ToolboxToolbox.
+* deprecated - Old code that either does not work anymore or does not do anything useful.
 
 Key things in these folders are described below.
 
