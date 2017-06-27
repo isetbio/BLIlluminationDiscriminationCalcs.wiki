@@ -1,10 +1,12 @@
+# Introduction
+
 
 <p align="center">
 <img src="https://github.com/isetbio/BLIlluminationDiscriminationCalcs/blob/master/wikiFigures/overviewSchematic.png" >
 </p>
 
 
-# Introduction
+# Directories
 This page serves a technical overview of the project.  The main functions that the user should be interacting with will be introduced here, together with information about how things are organized within the overall project.
 
 The project has the following folders
