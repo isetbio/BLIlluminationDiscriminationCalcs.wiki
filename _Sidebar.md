@@ -2,7 +2,7 @@
 * [[Installation|Installation Guide]]
 * [[Overview|Technical Overview]]
   * [[Data Organization|Data Organization]]
-  * Image Processing Pipeline
+  * [[Image Processing Pipeline|Image Processing Pipeline]]
   * Model Classification
   * Model Evaluation
 * [[Classification Tutorials|Classification Tutorials]]
