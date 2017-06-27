@@ -30,18 +30,3 @@ The project has the following folders
 * **validation** - validation code.  Key subdirectory has scripts which contain unit test scripts for various things.
 * **wikiFigures** - Figures for the wiki get moved in here for easy access.
 
-Key things in these folders are described below.
-
-# Function Descriptions
-
-## scripts
-### runAllFirstOrderCalcs
-This function runs the computational observer model computations for a single set of parameters. Its sister function `runAllFirstOrderCalcsParallel` is meant to be used for large sets of images which would otherwise share the same calculation parameters. A key difference between the two functions is that `runAllFirstOrderCalcs` allows for different `calcIDStr` variables while `runAllFirstOrderCalcsParallel` does not. Instead, it looks for a series of folders in the optical image directory with a shared root label, e.g. imagefolder1, imagefolder2, etc. and loads the optical images accordingly. See these two functions for more detailed information.
-
-### UniformMeanModelFit / WeightedMeanModelFit
-These two functions perform the same purpose: fitting the model data to the experimental data. As their naming scheme suggests, one uses the naive aggregation over all the patches in a scene while the other uses only those that subjects fixated at during the experiment. 
-
-## toolbox
-### getTresholdsForMeanPerformance
-
-### browseSingleThresholds
