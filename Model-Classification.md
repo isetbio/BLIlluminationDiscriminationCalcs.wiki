@@ -1,0 +1,8 @@
+### Running a single set of calculations
+`runAllFirstOrderCalcs` allows the user to run the entire computational observer model for a single or multiple sets of parameters. The script currently only allows for differences in which images to use when running multiple sets from a single call. In order to change the other parameters, it is necessary to run this function multiple times. The function itself provides comments documenting the purpose for each tunable parameter. Refer to these for more information.
+
+### Running many in parallel
+It is also possible to run multiple calculations in parallel. This is mainly implemented for scenes that are large and need to be split into smaller pieces. The function `runAllFirstOrderCalcsParallel` performs this task. It makes use of Matlab's parallel pool workers in order to speed up the calculation. If your system does not have access to Matlab's parpool, refrain from using this function. This function is best used on a cluster environment where jobs can be queued up. Refer to the function for more detailed documentation.
+
+### Replicating the paper calculations
+We are currently working on a manuscript for a paper reporting the results of calculations done using this repository. In this light, this repository also includes a script called `AllPaperCalculations` which performs all the computational observer calculations reported in the paper. Note that this script makes heavy use of the `runAllFirstOrderCalcsParallel` function and can take up to several weeks to complete in full when run on a cluster. If you are interested in specific subsets of the calculation, read through the function in order to get the necessary parameters which may be used independently with the two functions above.
