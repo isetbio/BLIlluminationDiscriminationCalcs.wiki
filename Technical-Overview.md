@@ -2,14 +2,16 @@
 This page serves a technical overview of the project.  The main functions that the user should be interacting with will be introduced here, together with information about how things are organized within the overall project.
 
 The project has the following folders
-* [[tutorials|tutorials]] - Tutorial scripts organized according to topic.  
+
 * [scripts](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Technical-Overview#scripts) - Production scripts that implement model calculations, organized according to model version.
-* [[validation|ValidationResults]] - validation code.  Key subdirectory has scripts which contain unit test scripts for various things.
+
 * [toolbox](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/wiki/Technical-Overview#toolbox) - Toolbox containing subfunctions used in other routines.
-* wikiFigures - Figures for the wiki get moved in here for easy access.
-* psychophysics - Publications and data related to the psychophysical experiment we are modeling.
 * configuration - Files and templates for ToolboxToolbox.
 * deprecated - Old code that either does not work anymore or does not do anything useful.
+* psychophysics - Publications and data related to the psychophysical experiment we are modeling.
+* tutorials - Tutorial scripts organized according to topic.  
+* validation - validation code.  Key subdirectory has scripts which contain unit test scripts for various things.
+* wikiFigures - Figures for the wiki get moved in here for easy access.
 
 Key things in these folders are described below.
 
