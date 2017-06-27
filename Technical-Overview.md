@@ -1,3 +1,13 @@
+
+<object data="BLIlluminationDiscriminationCalcs/wikiFigures/overviewSchematic.pdf" type="application/pdf" width="700px" height="700px">
+    <embed src="BLIlluminationDiscriminationCalcs/wikiFigures/overviewSchematic.pdf">
+        This browser does not support PDFs. Please download the PDF to view it: <a href="BLIlluminationDiscriminationCalcs/wikiFigures/overviewSchematic.pdf">Download PDF</a>.</p>
+    </embed>
+</object>
+
+
+
+
 # Introduction
 This page serves a technical overview of the project.  The main functions that the user should be interacting with will be introduced here, together with information about how things are organized within the overall project.
 
