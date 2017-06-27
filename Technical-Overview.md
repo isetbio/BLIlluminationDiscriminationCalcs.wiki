@@ -6,7 +6,7 @@ The steps in the processing pipeline are
 
 * Convert stimulus RGB images to ISETBIO scenes.
 * Compute the optical (retinal) image from the scene.
-* Compute the isomerizations from the optical image.
+* Compute the isomerizations from the optical image using a cone mosaic.
 * Apply a SVM to compute percent correct for psychophysical stimuli.
 * Fit psychometric functions to the computed percent correct data to extract thresholds.
 
