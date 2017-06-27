@@ -1,6 +1,6 @@
 * [[Home|Home]]
 * [[Installation|Installation Guide]]
-* [[How It Works|Technical Overview]]
+* [[Overview|Technical Overview]]
   * [[Data Organization|Data Organization]]
   * Image Processing Pipeline
   * Model Classification
