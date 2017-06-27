@@ -3,7 +3,7 @@
 * [[Overview|Technical Overview]]
   * [[Data Organization|Data Organization]]
   * [[Image Processing Pipeline|Image Processing Pipeline]]
-  * Model Classification
+  * [[Model Classification|Model Classification]]
   * Model Evaluation
 * [[Classification Tutorials|Classification Tutorials]]
 * [[Psychophysical Experiment|Psychophysical Experiment]]
