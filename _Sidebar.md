@@ -1,7 +1,7 @@
 * [[Home|Home]]
 * [[Installation|Installation Guide]]
 * [[How It Works|Technical Overview]]
-  * Data Organization
+  * [[Data Organization|Data Organization]]
   * Image Processing Pipeline
   * Model Classification
   * Model Evaluation
