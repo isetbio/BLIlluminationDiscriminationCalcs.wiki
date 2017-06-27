@@ -1,7 +1,17 @@
 * [[Home|Home]]
-  * [[Classification Tutorials|Classification Tutorials]]
-  * [[Psychophysical Experiment|Psychophysical Experiment]]
-  * [[First Order Model|First Order Model]]
+* [[Installation|Installation Guide]]
+* [[How It Works|Technical Overview]]
+  * Data Organization
+  * Image Processing Pipeline
+  * Model Classification
+  * Model Evaluation
+* [[Classification Tutorials|Classification Tutorials]]
+* [[Psychophysical Experiment|Psychophysical Experiment]]
+
+OLD ORGANIZATION
+* [[Classification Tutorials|Classification Tutorials]]
+* [[Psychophysical Experiment|Psychophysical Experiment]]
+* [[First Order Model|First Order Model]]
 * Technical
   * [[Overview|Technical Overview]]
   * [[First Order Model|Technical First Order Model]]
