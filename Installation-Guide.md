@@ -7,4 +7,4 @@ Clone this repository into the designated ToolboxToolbox project directory on yo
 `tbUseProject('BLIlluminationDiscriminationCalcs','runLocalHooks',true)`.
 
 ### File Directory Setup
-Prior to any calculations, please run the `setUpDirectories` function. This makes sure that the directory structure within the directory to which `sharedRootDir` points is set up appropriately for this project.
+Prior to any calculations, please run the `setUpDirectories` function. This makes sure that the directory structure within the directory to which `sharedRootDir` points is set up appropriately for this project. This only needs to be run once unless you accidentally or purposefully alter the local file structure in the directory that contains these files.
