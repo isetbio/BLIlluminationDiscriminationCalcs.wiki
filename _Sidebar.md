@@ -4,7 +4,7 @@
   * [[Data Organization|Data Organization]]
   * [[Image Processing Pipeline|Image Processing Pipeline]]
   * [[Model Classification|Model Classification]]
-  * Model Evaluation
+  * [[Model Evaluation|Model Evaluation]]
 * [[Classification Tutorials|Classification Tutorials]]
 * [[Psychophysical Experiment|Psychophysical Experiment]]
 * Making your own modifications
