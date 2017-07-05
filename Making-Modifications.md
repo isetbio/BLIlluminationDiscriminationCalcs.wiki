@@ -1,0 +1,5 @@
+The code for the model itself has been set in a manner that supports customized functions training/test data generation, choice of classification algorithm, and mosaic parameters. There are three subdirectories in the `toolbox` directory that hold these types of functions.
+
+The `ClassifierFunctions` subdirectory contains functions that describe how the classifier should use the training data to learn a decision rule. Each of these functions must take as input (trainingData,testingData,trainingClasses,testingClasses). The first output must be the percent correct value when of the predictions made on the testingData by a classifier trained on the trainingData. Furthermore, the function name must start with 'cf#_' where # is the next unused integer. This is because the function that loads the classifier function does so based on the alphanumerical listing of the functions the the directory.
+
+Similarly, the 'DatasetFunctions' folder contains functions that generate the training and test datasets used to train and evaluate the classifiers. 
