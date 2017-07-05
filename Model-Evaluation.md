@@ -11,7 +11,7 @@ There are several functions included in this toolbox for plotting and viewing th
 
 <br>
 
-These as well as other plotting functions reside in the Plotting folder within the toolbox folder.
+These as well as other plotting functions reside in the 'toolbox/Plotting' subdirectory.
 
 ### Fitting to experimental data
 There are three scripts in this repository that fit the model data to the experimental data. This is done by finding the noise factor value which minimizes the squared error between the two sets of thresholds. These scripts live in the `scripts/ModelFitting` subdirectory. They perform fits using a uniform averaging of patches, fixation weighted averaging, and fitting to the surface chromaticity varying experiment.
