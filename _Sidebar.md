@@ -7,7 +7,7 @@
   * [[Model Evaluation|Model Evaluation]]
 * [[Classification Tutorials|Classification Tutorials]]
 * [[Psychophysical Experiment|Psychophysical Experiment]]
-* Making your own modifications
+* [[Making modifications|Making Modifications]]
 
 OLD ORGANIZATION
 * [[Classification Tutorials|Classification Tutorials]]
