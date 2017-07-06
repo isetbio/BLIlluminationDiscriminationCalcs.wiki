@@ -8,13 +8,3 @@
 * [[Classification Tutorials|Classification Tutorials]]
 * [[Psychophysical Experiment|Psychophysical Experiment]]
 * [[Making modifications|Making Modifications]]
-
-OLD ORGANIZATION
-* [[Classification Tutorials|Classification Tutorials]]
-* [[Psychophysical Experiment|Psychophysical Experiment]]
-* [[First Order Model|First Order Model]]
-* Technical
-  * [[Overview|Technical Overview]]
-  * [[First Order Model|Technical First Order Model]]
-  * [[Classifier Wiki Figures|Wiki Figures for Classifier Tutorials]]
-  * [[First Order Model Wiki Figures|Wiki Figures for First Order Model]]
