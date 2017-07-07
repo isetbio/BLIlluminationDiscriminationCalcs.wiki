@@ -20,8 +20,7 @@ This page serves a technical overview of the project.  The main functions that t
 
 The project has the following folders
 
-* **scripts** - Production scripts that implement model calculations, organized according to model version.
-
+* **scripts** - Production scripts that implement model calculations and analyses.  
 * **toolbox** - Toolbox containing subfunctions used in other routines.
 * **configuration** - Files and templates for ToolboxToolbox.
 * **deprecated** - Old code that either does not work anymore or does not do anything useful.
