@@ -12,4 +12,4 @@ Finally, the model code is also written in a similar manner. In the `toolbox/Mod
 
 ### Calculation params 
 
-In order to make use of any new code added in the manner described above, it is necessary to change the parameters of the calculation. This can be done in the `runAllFirstOrderCalcs` script. The fields to change for the `calcParams` struct are `MODEL_ORDER`, `cFunction`, and `dFunction`, which refer to the model function number, classifier function number, and dataset function number respectively. Change these to the appropriate numbered function and the software will load it during runtime.
+In order to make use of any new code added in the manner described above, it is necessary to change the parameters of the calculation. This can be done in the `runAllFirstOrderCalcs` script. The fields to change for the `calcParams` struct are `MODEL_ORDER`, `cFunction`, and `dFunction`, which refer to the model function number, classifier function number, and dataset function number, respectively. Change these to the appropriate numbered function and the software will load it during runtime.
