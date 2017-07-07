@@ -27,6 +27,6 @@ The project has the following folders
 * **deprecated** - Old code that either does not work anymore or does not do anything useful.
 * **psychophysics** - Publications and data related to the psychophysical experiment we are modeling.
 * **tutorials** - Tutorial scripts organized according to topic.  
-* **validation** - validation code.  Key subdirectory has scripts which contain unit test scripts for various things.
+* **validation** - Scripts which contain unit test scripts for various things.
 * **wikiFigures** - Figures for the wiki get moved in here for easy access.
 
