@@ -6,5 +6,4 @@
   * [[Model Classification|Model Classification]]
   * [[Model Evaluation|Model Evaluation]]
 * [[Classification Tutorials|Classification Tutorials]]
-* [[Psychophysical Experiment|Psychophysical Experiment]]
 * [[Making modifications|Making Modifications]]
