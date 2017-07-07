@@ -1,1 +1,0 @@
-[This poster (PDF format)](https://github.com/isetbio/BLIlluminationDiscriminationCalcs/blob/master/psychophysics/publications/VSS15Poster.pdf), presented at the Vision Sciences Society Annual Meeting in 2015, provides a preliminary description of the experiment and data.  
