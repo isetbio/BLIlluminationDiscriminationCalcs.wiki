@@ -23,8 +23,6 @@ The project has the following folders
 * **scripts** - Production scripts that implement model calculations and analyses.  
 * **toolbox** - Toolbox containing subfunctions used in other routines.
 * **configuration** - Files and templates for ToolboxToolbox.
-* **deprecated** - Old code that either does not work anymore or does not do anything useful.
-* **psychophysics** - Publications and data related to the psychophysical experiment we are modeling.
 * **tutorials** - Tutorial scripts organized according to topic.  
 * **validation** - Scripts which contain unit test scripts for various things.
 * **wikiFigures** - Figures for the wiki get moved in here for easy access.
