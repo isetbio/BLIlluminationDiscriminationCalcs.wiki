@@ -1,6 +1,6 @@
 # Introduction
 
-We used ISETBIO to analyze how computational observer performance in the illumination discrimination task depends on the color direction of the illumination change. We approach this problem by training a support vector machine (SVM) to classify between cone isomerization signals corresponding to the different stimuli used in the task. To prevent the calculations from overwhelming our available compute resources, we had to split the scene into many small patches. Each patch went through the same processing pipeline as shown in the schematic below. 
+We used ISETBIO to analyze how computational observer performance in the illumination discrimination task depends on the color direction of the illumination change. We approach this problem by training a support vector machine (SVM) to classify between cone isomerization signals corresponding to the different stimuli used in the task. To prevent the calculations from overwhelming our available compute resources, we had to split the scene into many small patches. Each patch went through the same processing pipeline shown in the schematic below. 
 
 The steps in the processing pipeline are
 
@@ -22,8 +22,8 @@ The project has the following folders
 
 * **scripts** - Production scripts that implement model calculations and analyses.  
 * **toolbox** - Toolbox containing subfunctions used in other routines.
-* **configuration** - Files and templates for ToolboxToolbox.
+* **configuration** - Files and templates for use with ToolboxToolbox, RemoteDataToolbox, and UnitTestToolbox.
 * **tutorials** - Tutorial scripts organized according to topic.  
-* **validation** - Scripts which contain unit test scripts for various things.
-* **wikiFigures** - Figures for the wiki get moved in here for easy access.
+* **validation** - Scripts which implement unit and regression tests.
+* **wikiFigures** - Figures for the wiki get moved here for easy access.
 
