@@ -29,7 +29,7 @@ ImageData
 **Note:** the `ImageSet` directory can be a name of your choosing and is only serving as an example here.
 
 ### File naming conventions
-There are some constraints placed on the file naming scheme for the stimulus images and other data files down the processing pipeline for both coding convenience and to guard as a failsafe in case files are misplaced.
+There are some constraints placed on the file naming scheme for the stimulus images and other data files down the processing pipeline for both coding convenience and to allow checking in case files are misplaced.
 
 Within each of the five subdirectories (e.g. `BlueIllumination`) of a set of images, the file names must be in alphanumerical order (image1, image2, etc.). Furthermore, each image must be stored as a Matlab .mat file. If the image is not the only variable contained in the .mat file, then the image variable name must end in 'RGB'.
 
