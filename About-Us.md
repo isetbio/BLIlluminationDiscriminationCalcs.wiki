@@ -7,7 +7,7 @@ The project makes extensive use of the [ISETBIO](http:isetbio.org) tools and the
 
 The psychophysical experiments being modeled are a collaborative effort between the labs of Anya Hurlbert at Newcastle University and David Brainard at the University of Pennsylvania.
 
-The BLIlluminationDiscriminationCalcs project is (c) 2015 by the developers.  The code is released under the MIT License.  See more here: http://opensource.org/licenses/MIT.
+The BLIlluminationDiscriminationCalcs project is (c) 2015-2017 by the developers.  The code is released under the MIT License.  See more here: http://opensource.org/licenses/MIT.
 
 If you make use of this code in a published research, should should cite this project. Please contact David Brainard (brainard@psych.upenn.edu) for the appropriate current citation.
 
