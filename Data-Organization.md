@@ -13,7 +13,7 @@ root
       |- ImageData
       |- SceneData
 ```
-**Note:** `root` here refers to the designated directory for data.
+**Note:** `root` here refers to the designated shared root directory for data.
 
 Within the folders `ImageData`, `SceneData`, and `OpticalImageData` lie sets of images used for the calculation cached at various points of the processing pipeline. Each complete set of images must reside in a subdirectory for each of the folders mentioned. The structure is identical for the three folders and, using `ImageData` as an example, would be as follows:
 
