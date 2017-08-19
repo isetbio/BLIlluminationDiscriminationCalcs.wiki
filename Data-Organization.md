@@ -1,5 +1,5 @@
 ### Directory Structure
-Running the `setUpDirectories` function should have created new subdirectories in whatever folder you have designated to be shared root for the data storage for this project (see [[Installation Guide|Installation Guide]] if you have not done so). In case anything ever breaks and re-running the function does not fix it, below is the expected directory structure:
+Running the `setUpDirectories` function should have created new subdirectories in whatever folder you have designated to be the shared root for the data storage for this project (see [[Installation Guide|Installation Guide]] if you have not yet done so). In case anything ever breaks and re-running the function does not fix it, below is the expected directory structure:
 
 ```
 root
