@@ -2,7 +2,6 @@
 There are several functions included in this toolbox for plotting and viewing thresholds extracted from the model data. These include functions that plot individual psychometric fits as well as functions that plot the thresholds extracted against the noise factor. Each function is self-documented so refer the relevant function for details. Below is a list of important functions with a brief summary of their purpose:
 
 <br>
-
 `browseSingleThresholds` - Provides user controls to browse through the set of all threshold fits for a particular set of calculations.
 
 `plotAllThresholds` - Plots thresholds against noise for a particular set of calculations.
@@ -10,7 +9,6 @@ There are several functions included in this toolbox for plotting and viewing th
 `plotThresholdForMeanPerformance` - Calculates the thresholds for the mean performance over a set of calculations.
 
 <br>
-
 These as well as other plotting functions reside in the `toolbox/Plotting` subdirectory.
 
 ### Fitting to experimental data
