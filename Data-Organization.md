@@ -28,6 +28,11 @@ ImageData
 ```
 **Note:** the `ImageSet` directory can be a name of your choosing and is only serving as an example here.
 
+### Additional Folders
+In addition to the directories listed above, two of the tutorials in the `tutorials/dataClassification/` folder expect to have folders named `ClassifierComparisons` and `Plots` in the `IBIO_analysis/BLIlluminationDiscriminationCalcs` directory. The tutorials that expect these folders are `t_ComparingClassifiersWithData` and `t_PlotResults`, respectively. These tutorials deal with comparing different types of linear classifiers provided in Matlab and visualizing the differences in their classifications.
+
+We have also locally created an additional folder called `ModelDataZips` also in the `IBIO_analysis/BLIlluminationDiscriminationCalcs` folder. This additional folder is completely optional and no code in this repository has any dependencies on it. The purpose of this folder is to store compressed collections of model outputs, e.g. a set of model performances for patches that belong to the same scene, for organizational purposes, as the `SimpleChooserData` can become cluttered rather quickly. It is up to your discretion as to whether such a folder will be necessary for your usage purposes.
+
 ### File naming conventions
 There are some constraints placed on the file naming scheme for the stimulus images and other data files down the processing pipeline for both coding convenience and to allow checking in case files are misplaced.
 
